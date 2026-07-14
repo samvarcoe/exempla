@@ -1,0 +1,21 @@
+{
+  "name": "exempla",
+  "version": "0.0.1",
+  "description": "An acceptance test runner for Specification by Example",
+  "keywords": [
+    "sbe",
+    "specification-by-example",
+    "acceptance-testing",
+    "bdd",
+    "gherkin",
+    "examples"
+  ],
+  "author": "Samuel Varcoe",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "README.md"
+  ]
+}
