@@ -1,0 +1,122 @@
+name: Acceptance Tests
+
+on:
+  workflow_call:
+  workflow_dispatch:
+
+# `specs` runs a module's binding check, so exactly one job per module sets it.
+jobs:
+  acceptance:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: core mocha serial
+            script: core:tests:acceptance:mocha:serial
+            specs: core/tests/acceptance/specs
+          - name: core mocha parallel
+            script: core:tests:acceptance:mocha:parallel
+          - name: core vitest serial
+            script: core:tests:acceptance:vitest:serial
+          - name: core vitest parallel
+            script: core:tests:acceptance:vitest:parallel
+          - name: core vitest concurrent
+            script: core:tests:acceptance:vitest:concurrent
+          - name: core vitest non-isolated
+            script: core:tests:acceptance:vitest:non-isolated
+          - name: core vitest threads
+            script: core:tests:acceptance:vitest:threads
+          - name: core playwright serial
+            script: core:tests:acceptance:playwright:serial
+          - name: core playwright parallel
+            script: core:tests:acceptance:playwright:parallel
+          - name: core playwright fully-parallel
+            script: core:tests:acceptance:playwright:fully-parallel
+          - name: core wdio serial
+            script: core:tests:acceptance:wdio:serial
+          - name: core wdio parallel
+            script: core:tests:acceptance:wdio:parallel
+          - name: adapters mocha serial
+            script: adapters:tests:acceptance:mocha:serial
+            specs: adapters/
+          - name: adapters mocha parallel
+            script: adapters:tests:acceptance:mocha:parallel
+          - name: adapters vitest serial
+            script: adapters:tests:acceptance:vitest:serial
+          - name: adapters vitest parallel
+            script: adapters:tests:acceptance:vitest:parallel
+          - name: adapters vitest concurrent
+            script: adapters:tests:acceptance:vitest:concurrent
+          - name: adapters vitest non-isolated
+            script: adapters:tests:acceptance:vitest:non-isolated
+          - name: adapters vitest threads
+            script: adapters:tests:acceptance:vitest:threads
+          - name: adapters playwright serial
+            script: adapters:tests:acceptance:playwright:serial
+          - name: adapters playwright parallel
+            script: adapters:tests:acceptance:playwright:parallel
+          - name: adapters playwright fully-parallel
+            script: adapters:tests:acceptance:playwright:fully-parallel
+          - name: adapters wdio serial
+            script: adapters:tests:acceptance:wdio:serial
+          - name: adapters wdio parallel
+            script: adapters:tests:acceptance:wdio:parallel
+          - name: tools mocha serial
+            script: tools:tests:acceptance:mocha:serial
+            browsers: true
+            specs: tools/
+          - name: tools mocha parallel
+            script: tools:tests:acceptance:mocha:parallel
+            browsers: true
+          - name: tools vitest serial
+            script: tools:tests:acceptance:vitest:serial
+            browsers: true
+          - name: tools vitest parallel
+            script: tools:tests:acceptance:vitest:parallel
+            browsers: true
+          - name: tools vitest concurrent
+            script: tools:tests:acceptance:vitest:concurrent
+            browsers: true
+          - name: tools vitest non-isolated
+            script: tools:tests:acceptance:vitest:non-isolated
+            browsers: true
+          - name: tools vitest threads
+            script: tools:tests:acceptance:vitest:threads
+            browsers: true
+          - name: tools playwright serial
+            script: tools:tests:acceptance:playwright:serial
+            browsers: true
+          - name: tools playwright parallel
+            script: tools:tests:acceptance:playwright:parallel
+            browsers: true
+          - name: tools playwright fully-parallel
+            script: tools:tests:acceptance:playwright:fully-parallel
+            browsers: true
+          - name: tools wdio serial
+            script: tools:tests:acceptance:wdio:serial
+            browsers: true
+          - name: tools wdio parallel
+            script: tools:tests:acceptance:wdio:parallel
+            browsers: true
+          - name: utils
+            script: utils:tests:acceptance
+            specs: utils/
+    name: ${{ matrix.name }}
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+
+      - name: Setup
+        uses: ./.github/actions/setup
+
+      - name: Browsers
+        if: matrix.browsers
+        run: npx playwright install --with-deps chromium firefox webkit
+
+      - name: Acceptance Tests
+        run: npm run ${{ matrix.script }}
+
+      - name: Binding Check
+        if: matrix.specs
+        run: npm run tests:binding -- --fgrep ${{ matrix.specs }}

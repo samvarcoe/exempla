@@ -1,0 +1,93 @@
+. "$(dirname "$0")/lib.sh"
+
+CHANGED_FILES="$(git diff --cached --name-only --no-renames)"
+force_on_shared_inputs "$CHANGED_FILES" HEAD ""
+
+# The variant matrix's head, HEAD in adapters/harness/src/runner-variant.ts: change both together.
+MATRIX_HEAD='mocha:serial,wdio:parallel,vitest:concurrent,playwright:fully-parallel'
+
+echo "checking project build"
+npx tsc --noEmit
+
+echo "linting staged files"
+npx lint-staged
+
+if should_run "eslint\.config\.js$"; then
+	echo "linting every file"
+	npm run lint
+else
+	echo "no lint rules staged, skipping full lint"
+fi
+
+if should_run "adapters/.*/fixtures/" "core/tests/acceptance/fixtures/" "tools/.*/fixtures/" "tests/fixture-paths\.ts$"; then
+	echo "checking fixture paths"
+	npm run tests:fixture-paths
+else
+	echo "no fixture inputs staged, skipping fixture path check"
+fi
+
+if should_run "$CORE_SUITE"; then
+	echo "running core acceptance tests on the variant matrix's head"
+	VARIANTS="$MATRIX_HEAD" npm run core:tests:acceptance:run
+else
+	echo "no core acceptance inputs staged, skipping core acceptance tests"
+fi
+
+# Each binding check reads its feature files with the Gherkin parser.
+if should_bind "core/requirements/" "core/tests/acceptance/specs/" "tests/binding/" "utils/gherkin/src/"; then
+	echo "running core binding check"
+	npm run tests:binding -- --fgrep core/tests/acceptance/specs
+else
+	echo "no core binding inputs staged, skipping core binding check"
+fi
+
+if should_run "$UTILS_SUITE"; then
+	echo "running utils acceptance tests"
+	npm run utils:tests:acceptance
+else
+	echo "no utils acceptance inputs staged, skipping utils acceptance tests"
+fi
+
+if should_bind "utils/[^/]+/requirements/" "utils/[^/]+/tests/acceptance/specs/" "tests/binding/" "utils/gherkin/src/"; then
+	echo "running utils binding check"
+	npm run tests:binding -- --fgrep utils/
+else
+	echo "no utils binding inputs staged, skipping utils binding check"
+fi
+
+if should_run "$ADAPTERS_SUITE"; then
+	echo "running adapters acceptance tests on the variant matrix's head"
+	VARIANTS="$MATRIX_HEAD" npm run adapters:tests:acceptance:run
+else
+	echo "no adapters acceptance inputs staged, skipping adapters acceptance tests"
+fi
+
+if should_bind "adapters/[^/]+/requirements/" "adapters/[^/]+/tests/acceptance/specs/" "tests/binding/" "utils/gherkin/src/"; then
+	echo "running adapters binding check"
+	npm run tests:binding -- --fgrep adapters/
+else
+	echo "no adapters binding inputs staged, skipping adapters binding check"
+fi
+
+if should_run "$TOOLS_SUITE"; then
+	echo "running tools acceptance tests on the variant matrix's head"
+	VARIANTS="$MATRIX_HEAD" npm run tools:tests:acceptance:run
+else
+	echo "no tools acceptance inputs staged, skipping tools acceptance tests"
+fi
+
+if should_bind "tools/[^/]+/requirements/" "tools/[^/]+/tests/acceptance/specs/" "tests/binding/" "utils/gherkin/src/"; then
+	echo "running tools binding check"
+	npm run tests:binding -- --fgrep tools/
+else
+	echo "no tools binding inputs staged, skipping tools binding check"
+fi
+
+# The gate's fixtures register through the runner-variant interface, and its
+# merge scenario copies .gitattributes.
+if should_run "adapters/mutation-gate/" "adapters/runner-variants/src/" "adapters/harness/src/runner-variant\.ts$" "\.gitattributes$"; then
+	echo "running mutation gate tests"
+	npm run adapters:tests:mutation-gate
+else
+	echo "no mutation gate inputs staged, skipping mutation gate tests"
+fi

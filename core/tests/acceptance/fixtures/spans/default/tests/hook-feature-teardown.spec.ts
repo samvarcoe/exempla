@@ -1,0 +1,19 @@
+import { feature } from '#exempla';
+import { afterAll } from '../../../../../../../adapters/harness/src/hooks.ts';
+
+const { reportingClock } = globalThis as { reportingClock?: { tick(ms: number): void } };
+
+if (!reportingClock) {
+    throw new Error('reportingClock fake timer not found on globalThis');
+}
+
+feature('hook-feature-teardown', ({ scenario, span }) => {
+    afterAll(async () => {
+        reportingClock.tick(1000);
+        span('Stop the payment stub', () => reportingClock.tick(1000));
+    });
+
+    scenario('A scenario', async ({ given }) => {
+        given.met();
+    });
+});

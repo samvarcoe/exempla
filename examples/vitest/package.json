@@ -1,0 +1,36 @@
+{
+  "name": "exempla-example-vitest",
+  "description": "A complete, runnable Exempla consumer project on Vitest",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.22.1"
+  },
+  "imports": {
+    "#auth-service": {
+      "broken": "./src/broken/auth-service.ts",
+      "default": "./src/working/auth-service.ts"
+    },
+    "#mail-catcher": {
+      "broken": "./src/broken/mail-catcher.ts",
+      "default": "./src/working/mail-catcher.ts"
+    }
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:broken": "vitest run --mode broken",
+    "report": "node report.ts",
+    "lint": "eslint",
+    "typecheck": "tsc && tsc --customConditions broken"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "@types/node": "^24.0.0",
+    "eslint": "^10.0.0",
+    "exempla": "^0.9.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.0.0",
+    "vite": "^8.0.0",
+    "vitest": "^5.0.1"
+  }
+}

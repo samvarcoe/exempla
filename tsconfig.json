@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "isolatedModules": true,
+    "target": "ES2022",
+    "lib": ["ES2024"], // Map.groupBy in core/src/report.ts; the engines floor (Node 24.22.1) has it
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "rootDir": ".",
+    "outDir": "./dist",
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "allowImportingTsExtensions": true,
+    "rewriteRelativeImportExtensions": true,
+    "allowJs": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+  },
+  "include": ["core", "utils", "adapters", "tools", "tests"],
+  // A program naming both entry points merges their native types, so these fixtures are checked under their runner's own configuration
+  "exclude": ["core/tests/acceptance/fixtures/native-arguments/tests"]
+}

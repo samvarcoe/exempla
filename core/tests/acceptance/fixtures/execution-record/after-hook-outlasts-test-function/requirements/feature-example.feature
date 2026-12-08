@@ -1,0 +1,6 @@
+# Fixture: test input for requirements/execution-record/execution.feature
+Feature: Outlasting Hook As An Example
+  Scenario: Timing out parameterised scenario
+    Examples:
+      | example            |
+      | Timing out example |

@@ -1,0 +1,83 @@
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry-run:
+        description: Run every gate and rehearse the publish, without publishing, tagging or releasing.
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  static:
+    uses: ./.github/workflows/static.yml
+
+  acceptance:
+    uses: ./.github/workflows/test-acceptance.yml
+
+  packaging:
+    uses: ./.github/workflows/test-packaging.yml
+    with:
+      full-matrix: true
+
+  mutation:
+    uses: ./.github/workflows/test-mutation.yml
+
+  publish:
+    needs: [static, acceptance, packaging, mutation]
+    runs-on: ubuntu-latest
+    # npm trusted publishing authenticates with the job's OIDC token, so no npm token is stored.
+    permissions:
+      id-token: write
+      contents: write
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+
+      - name: Set Up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          registry-url: https://registry.npmjs.org
+
+      - name: Install Dependencies
+        run: npm ci
+
+      - name: Build The Project
+        run: npm run build
+
+      - name: Read Release Version
+        run: |
+          RELEASE_TAG="v$(node -p "require('./package.json').version")"
+          echo "RELEASE_TAG=${RELEASE_TAG}" >> "$GITHUB_ENV"
+          echo "Releasing ${RELEASE_TAG}"
+
+      - name: Validate Tag Does Not Exist
+        run: |
+          if git ls-remote --exit-code --tags origin "refs/tags/${RELEASE_TAG}" > /dev/null; then
+            echo "::error::Tag ${RELEASE_TAG} already exists. Bump the version in package.json first."
+            exit 1
+          fi
+          echo "Tag ${RELEASE_TAG} is available."
+
+      - name: Publish Package
+        run: npm publish ${{ inputs.dry-run && '--dry-run' || '' }}
+
+      - name: Push Tag
+        if: ${{ !inputs.dry-run }}
+        run: |
+          git tag "${RELEASE_TAG}"
+          git push origin "${RELEASE_TAG}"
+
+      - name: Create GitHub Release
+        if: ${{ !inputs.dry-run }}
+        run: |
+          gh release create "${RELEASE_TAG}" \
+            --title "Release ${RELEASE_TAG}" \
+            --generate-notes \
+            --verify-tag
+        env:
+          GH_TOKEN: ${{ github.token }}

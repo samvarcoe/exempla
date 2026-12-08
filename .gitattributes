@@ -1,0 +1,4 @@
+# The mutation gate rewrites each test list on every run that reaches its
+# verdict; a union of two lists is always safe for it to read.
+core/mutation-tests.txt merge=union
+adapters/mutation-tests.txt merge=union

@@ -1,0 +1,47 @@
+{
+  "$schema": "../node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "packageManager": "npm",
+  "ignorePatterns": [
+    ".tmp/compile-cache"
+  ],
+  "reporters": [
+    "html",
+    "json",
+    "clear-text",
+    "progress"
+  ],
+  "coverageAnalysis": "perTest",
+  "dryRunTimeoutMinutes": 30,
+  "checkers": [
+    "typescript"
+  ],
+  "tsconfigFile": "tsconfig.json",
+  "thresholds": {
+    "high": 100,
+    "low": 100,
+    "break": 100
+  },
+  "testRunner": "mocha",
+  "mochaOptions": {
+    "config": "./adapters/.mocharc.json"
+  },
+  "mutate": [
+    "./adapters/driver/src/process-driver.ts",
+    "./adapters/driver/src/held-failure.ts",
+    "./adapters/driver/src/overlay-helpers.ts",
+    "./adapters/driver/src/mocha/driver.ts",
+    "./adapters/driver/src/playwright/driver.ts",
+    "./adapters/driver/src/vitest/driver.ts",
+    "./adapters/driver/src/wdio/driver.ts",
+    "./adapters/reporter/src/mocha/evidence-reporter.cjs",
+    "./adapters/reporter/src/playwright/evidence-reporter.ts",
+    "./adapters/reporter/src/vitest/evidence-reporter.ts",
+    "./adapters/reporter/src/wdio/evidence-reporter.ts"
+  ],
+  "htmlReporter": {
+    "fileName": "output/mutation/adapters.html"
+  },
+  "jsonReporter": {
+    "fileName": "output/mutation/adapters.json"
+  }
+}

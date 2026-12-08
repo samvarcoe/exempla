@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Example Auth</title>
+</head>
+<body>
+    <main id="view"></main>
+    <p id="status" role="status"></p>
+    <p id="alert" role="alert"></p>
+
+    <template id="sign-in">
+        <h1>Sign in</h1>
+        <form novalidate>
+            <label>Email <input name="email" type="email"></label>
+            <label>Password <input name="password" type="password"></label>
+            <button>Sign in</button>
+            <button name="via" value="identity-provider" data-identity-provider hidden>Sign in with your organisation</button>
+        </form>
+        <p><a href="#register">Register</a> · <a href="#forgot">Forgot your password?</a></p>
+    </template>
+
+    <template id="register">
+        <h1>Create an account</h1>
+        <form novalidate>
+            <label>Email <input name="email" type="email"></label>
+            <label>Password <input name="password" type="password"></label>
+            <button>Register</button>
+        </form>
+    </template>
+
+    <template id="forgot">
+        <h1>Reset your password</h1>
+        <form novalidate>
+            <label>Email <input name="email" type="email"></label>
+            <button>Send reset link</button>
+        </form>
+    </template>
+
+    <template id="reset">
+        <h1>Choose a new password</h1>
+        <form novalidate>
+            <label>New password <input name="password" type="password"></label>
+            <button>Reset password</button>
+        </form>
+    </template>
+
+    <template id="account">
+        <h1>Your account</h1>
+        <p>Signed in as <span id="email"></span></p>
+    </template>
+
+    <!-- A classic script, since Chrome refuses module scripts from file://. -->
+    <script>
+        'use strict';
+
+        const LOCKOUT_THRESHOLD = 3;
+
+        const settings = new URLSearchParams(location.search);
+        // Where the page sends its mail.
+        const mailUrl = settings.get('mail');
+        // The organisation's identity provider, which vouches for its members.
+        const identityProviderUrl = settings.get('identityProvider');
+
+        // Chrome keeps no cookies on file://, so state lives in localStorage.
+        const load = (key, fallback) => JSON.parse(localStorage.getItem(key)) ?? fallback;
+        const save = (key, value) => localStorage.setItem(key, JSON.stringify(value));
+
+        const isEmailAddress = (email) => /^[^\s@]+@[^\s@]+$/.test(email);
+        const isLocked = (account) => account.failedAttempts > LOCKOUT_THRESHOLD;
+        const randomToken = () => Array.from(crypto.getRandomValues(new Uint8Array(16)), (byte) => byte.toString(16).padStart(2, '0')).join('');
+
+        const statusLine = document.getElementById('status');
+        const alertLine = document.getElementById('alert');
+
+        const tell = (message) => {
+            statusLine.textContent = message;
+        };
+        const warn = (message) => {
+            alertLine.textContent = message;
+        };
+
+        const sendMail = async (mail) => {
+            const response = await fetch(mailUrl, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(mail) });
+
+            if (!response.ok) {
+                throw new Error(`The mail server refused the mail: ${response.status}`);
+            }
+        };
+
+        const vouchedFor = async (email) => {
+            try {
+                const response = await fetch(identityProviderUrl, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email }) });
+
+                return response.ok;
+            }
+            catch {
+                return false;
+            }
+        };
+
+        const handlers = {
+            'sign-in': async ({ email, password, via }) => {
+                const accounts = load('accounts', {});
+                const account = accounts[email];
+
+                if (account === undefined) {
+                    return warn('Sign-in failed');
+                }
+
+                if (isLocked(account)) {
+                    return warn('Account locked');
+                }
+
+                if (via === 'identity-provider') {
+                    if (!await vouchedFor(email)) {
+                        return warn('Sign-in failed');
+                    }
+
+                    save('session', email);
+                    return go('');
+                }
+
+                if (password !== account.password) {
+                    account.failedAttempts += 1;
+                    save('accounts', accounts);
+
+                    return warn(isLocked(account) ? 'Account locked' : 'Sign-in failed');
+                }
+
+                account.failedAttempts = 0;
+                save('accounts', accounts);
+                save('session', email);
+                go('');
+            },
+
+            register: ({ email, password }) => {
+                const accounts = load('accounts', {});
+
+                if (!isEmailAddress(email)) {
+                    return warn('Enter a valid email address');
+                }
+
+                // The same message whatever the reason, so a visitor cannot probe which addresses hold accounts.
+                if (accounts[email] !== undefined) {
+                    return warn('Registration failed');
+                }
+
+                accounts[email] = { password, failedAttempts: 0 };
+                save('accounts', accounts);
+                go('');
+                tell('Account created');
+            },
+
+            // The same reply whether or not the address holds an account.
+            forgot: async ({ email }) => {
+                try {
+                    if (load('accounts', {})[email] !== undefined) {
+                        const token = randomToken();
+                        save('resetTokens', { ...load('resetTokens', {}), [token]: email });
+                        await sendMail({ to: email, subject: 'Reset your password', body: `Reset your password: ${new URL(`#reset/${token}`, location.href)}` });
+                    }
+
+                    tell('Check your email for a reset link');
+                }
+                catch {
+                    warn('The reset link could not be sent');
+                }
+            },
+
+            reset: ({ password }, token) => {
+                const resetTokens = load('resetTokens', {});
+                const accounts = load('accounts', {});
+                const account = accounts[resetTokens[token]];
+
+                if (account === undefined) {
+                    return warn('This link has already been used');
+                }
+
+                delete resetTokens[token];
+                account.password = password;
+                account.failedAttempts = 0;
+                save('resetTokens', resetTokens);
+                save('accounts', accounts);
+                go('');
+                tell('Password reset');
+            },
+        };
+
+        const show = () => {
+            const [route, token] = location.hash.slice(1).split('/');
+            const session = load('session', null);
+            const view = session !== null ? 'account' : route in handlers ? route : 'sign-in';
+
+            document.getElementById('view').replaceChildren(document.getElementById(view).content.cloneNode(true));
+            tell('');
+            warn('');
+
+            if (view === 'account') {
+                document.getElementById('email').textContent = session;
+            }
+
+            if (identityProviderUrl !== null) {
+                document.querySelector('[data-identity-provider]')?.removeAttribute('hidden');
+            }
+
+            document.querySelector('form')?.addEventListener('submit', (event) => {
+                event.preventDefault();
+                tell('');
+                warn('');
+                handlers[view](Object.fromEntries(new FormData(event.target, event.submitter)), token);
+            });
+        };
+
+        // Moves to a view at once, where a hash change would wait for the event.
+        const go = (route) => {
+            history.pushState(null, '', route === '' ? location.pathname + location.search : `#${route}`);
+            show();
+        };
+
+        window.addEventListener('hashchange', show);
+        show();
+    </script>
+</body>
+</html>

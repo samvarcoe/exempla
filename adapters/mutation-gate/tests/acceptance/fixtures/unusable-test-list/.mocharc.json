@@ -1,0 +1,9 @@
+{
+    "require": [
+        "./adapters/runner-variants/src/runner-variants.ts"
+    ],
+    "ui": "runner-variants",
+    "spec": [
+        "./adapters/mutation-gate/tests/acceptance/fixtures/unusable-test-list/tests/*.spec.ts"
+    ]
+}

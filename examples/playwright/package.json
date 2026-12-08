@@ -1,0 +1,35 @@
+{
+  "name": "exempla-example-playwright",
+  "description": "A complete, runnable Exempla consumer project on the Playwright test runner",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.22.1"
+  },
+  "imports": {
+    "#mail-catcher": {
+      "broken": "./src/broken/mail-catcher.ts",
+      "default": "./src/working/mail-catcher.ts"
+    },
+    "#site": {
+      "broken": "./src/broken/site.ts",
+      "default": "./src/working/site.ts"
+    }
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:broken": "npm test --node-options=--conditions=broken --",
+    "report": "node report.ts",
+    "lint": "eslint",
+    "typecheck": "tsc && tsc --customConditions broken"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^24.0.0",
+    "eslint": "^10.0.0",
+    "exempla": "^0.9.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.0.0"
+  }
+}

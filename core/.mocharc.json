@@ -1,0 +1,12 @@
+{
+    "require": [
+        "./adapters/runner-variants/src/runner-variants.ts"
+    ],
+    "ui": "runner-variants",
+    "spec": [
+        "./core/tests/acceptance/specs/**/*.spec.ts"
+    ],
+    "parallel": true,
+    "timeout": 15000,
+    "reporter": "dot"
+}

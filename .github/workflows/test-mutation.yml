@@ -1,0 +1,33 @@
+name: Mutation Tests
+
+on:
+  workflow_call:
+  workflow_dispatch:
+
+jobs:
+  mutation:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: core
+            script: core:tests:mutation
+          - name: utils
+            script: utils:tests:mutation
+          - name: adapters
+            script: adapters:tests:mutation
+          - name: mutation bridge
+            script: adapters:tests:mutation-bridge
+          - name: mutation gate
+            script: adapters:tests:mutation-gate
+    name: ${{ matrix.name }}
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+
+      - name: Setup
+        uses: ./.github/actions/setup
+
+      - name: Mutation Tests
+        run: npm run ${{ matrix.script }}

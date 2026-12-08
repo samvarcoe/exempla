@@ -1,0 +1,3 @@
+{
+    "require": ["./setup.ts", "./exempla-mocha.ts"]
+}

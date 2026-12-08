@@ -1,0 +1,12 @@
+{
+    "require": [
+        "./adapters/harness/tests/support/process-guard.ts",
+        "./adapters/runner-variants/src/runner-variants.ts"
+    ],
+    "ui": "runner-variants",
+    "spec": ["./adapters/*/tests/acceptance/specs/**/*.spec.ts"],
+    "ignore": ["adapters/mutation-gate/tests/acceptance/specs/**"],
+    "parallel": true,
+    "timeout": 15000,
+    "reporter": "dot"
+}

@@ -1,0 +1,7 @@
+# Fixture: test input for requirements/binding-validation.feature
+Feature: Binding Validation Matching Rows
+  Scenario: Parameterised
+    Examples:
+      | example        |
+      | first example  |
+      | second example |

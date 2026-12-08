@@ -1,0 +1,9 @@
+{
+  "ui": "bdd",
+  "spec": [
+    "./utils/*/tests/acceptance/specs/**/*.spec.ts"
+  ],
+  "parallel": true,
+  "timeout": 10000,
+  "reporter": "dot"
+}

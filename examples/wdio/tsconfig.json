@@ -1,0 +1,16 @@
+{
+    "compilerOptions": {
+        "strict": true,
+        "module": "nodenext",
+        "moduleResolution": "nodenext",
+        "target": "ES2022",
+        "types": ["node", "@wdio/mocha-framework", "@wdio/globals/types", "exempla/wdio"],
+        "noEmit": true,
+        "allowImportingTsExtensions": true,
+        "verbatimModuleSyntax": true,
+        "erasableSyntaxOnly": true,
+        // WebdriverIO's own declarations, behind `@wdio/globals`, fail a full library check as of 9.33.1.
+        "skipLibCheck": true
+    },
+    "include": ["src", "tests", "exempla.config.ts", "setup.ts", "report.ts", "wdio.conf.ts"]
+}

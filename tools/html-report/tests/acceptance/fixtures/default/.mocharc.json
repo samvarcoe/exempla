@@ -1,0 +1,6 @@
+{
+    "require": [
+        "../../../../../../core/tests/acceptance/fixtures/support/setup.ts",
+        "../../../../../../core/tests/acceptance/fixtures/support/exempla-mocha.ts"
+    ]
+}

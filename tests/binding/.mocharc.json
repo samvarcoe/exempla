@@ -1,0 +1,7 @@
+{
+    "spec": [
+        "./tests/binding/*.spec.ts"
+    ],
+    "timeout": 300000,
+    "reporter": "spec"
+}

@@ -1,0 +1,4 @@
+{
+    "require": ["../../../../src/runner-variants.ts"],
+    "ui": "runner-variants"
+}

@@ -1,0 +1,5 @@
+{
+    "require": ["../../support/setup.ts", "../../support/exempla-mocha.ts"],
+    "retries": 1,
+    "timeout": 200
+}

@@ -1,0 +1,29 @@
+name: Static Checks
+
+on:
+  workflow_call:
+  workflow_dispatch:
+
+jobs:
+  static:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - check: lint
+            run: npm run lint
+          - check: types
+            run: npx tsc --noEmit
+          - check: fixture paths
+            run: npm run tests:fixture-paths
+    name: ${{ matrix.check }}
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+
+      - name: Setup
+        uses: ./.github/actions/setup
+
+      - name: ${{ matrix.check }}
+        run: ${{ matrix.run }}

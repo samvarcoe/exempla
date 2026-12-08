@@ -1,0 +1,4 @@
+{
+    "require": ["../../support/setup.ts", "../../support/exempla-mocha.ts"],
+    "retries": 1
+}

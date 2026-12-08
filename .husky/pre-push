@@ -1,0 +1,64 @@
+. "$(dirname "$0")/lib.sh"
+
+# A failed fetch, offline say, must not block the push.
+git fetch --quiet origin main 2>/dev/null || true
+CHANGED_FILES=""
+while read -r local_ref local_sha remote_ref remote_sha; do
+	# An all-zero sha is a deleted ref, which pushes nothing.
+	case "$local_sha" in
+		*[!0]*) ;;
+		*) continue ;;
+	esac
+
+	if git merge-base --is-ancestor "$remote_sha" "$local_sha" 2>/dev/null; then
+		base="$remote_sha"
+	elif ! base="$(git merge-base origin/main "$local_sha" 2>/dev/null)"; then
+		FORCE_ALL=1
+		continue
+	fi
+
+	files="$(git diff --name-only --no-renames "$base" "$local_sha")"
+	force_on_shared_inputs "$files" "$base" "$local_sha"
+	CHANGED_FILES="$CHANGED_FILES
+$files"
+done
+
+note_test_list() {
+	if [ -n "$(git status --porcelain -- "$1")" ]; then
+		echo "the mutation gate changed $1: commit it to this branch before its pull request merges"
+	fi
+}
+
+# The performance gate is disabled until it stops failing unchanged code: backlog/issues/performance-gate-reliability.md
+echo "performance gate disabled, skipping performance tests"
+
+# A mutation run's tests are its module's acceptance suite.
+if should_run "$CORE_SUITE" "core/stryker\.config\.json$" "$GATE"; then
+	echo "running core mutation tests"
+	npm run core:tests:mutation
+	note_test_list core/mutation-tests.txt
+else
+	echo "no core mutation inputs changed, skipping core mutation tests"
+fi
+
+if should_run "$UTILS_SUITE" "utils/stryker\.config\.json$"; then
+	echo "running utils mutation tests"
+	npm run utils:tests:mutation
+else
+	echo "no utils mutation inputs changed, skipping utils mutation tests"
+fi
+
+if should_run "$ADAPTERS_SUITE" "adapters/stryker\.config\.json$" "$GATE"; then
+	echo "running adapters mutation tests"
+	npm run adapters:tests:mutation
+	note_test_list adapters/mutation-tests.txt
+else
+	echo "no adapters mutation inputs changed, skipping adapters mutation tests"
+fi
+
+if should_run "adapters/(harness|reporter|runner-variants)/src/" "adapters/harness/tests/e2e/"; then
+	echo "running mutation bridge tests"
+	npm run adapters:tests:mutation-bridge
+else
+	echo "no mutation bridge inputs changed, skipping mutation bridge tests"
+fi

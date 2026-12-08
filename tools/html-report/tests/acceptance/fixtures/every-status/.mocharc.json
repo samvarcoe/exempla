@@ -1,0 +1,8 @@
+{
+    "require": [
+        "../../../../../../core/tests/acceptance/fixtures/support/setup.ts",
+        "../../../../../../core/tests/acceptance/fixtures/support/exempla-mocha.ts"
+    ],
+    "retries": 1,
+    "timeout": 200
+}

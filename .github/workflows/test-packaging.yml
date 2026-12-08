@@ -1,0 +1,113 @@
+name: Packaging Tests
+
+on:
+  workflow_call:
+    inputs:
+      full-matrix:
+        description: Run each runner's full grid instead of the PR slice.
+        type: boolean
+        default: false
+  workflow_dispatch:
+    inputs:
+      full-matrix:
+        description: Run each runner's full grid instead of the PR slice.
+        type: boolean
+        default: true
+
+jobs:
+  mocha:
+    runs-on: ${{ matrix.os }}-latest
+    strategy:
+      fail-fast: false
+      # Before dropping a leg, read the packaging matrix in tests/README.md: some legs are the only test of what they cover.
+      matrix: >-
+        ${{ inputs.full-matrix
+        && fromJSON('{"os": ["ubuntu", "macos"], "node-version": ["24.22.1", "24"], "mocha-version": ["10.3.0", "10", "11.0.0", "11"], "include": [{"mocha-version": "10.3.0", "types-mocha-version": "10.0.0"}, {"mocha-version": "11.0.0", "types-mocha-version": "10.0.0"}]}')
+        || fromJSON('{"os": ["ubuntu"], "node-version": ["24"], "mocha-version": ["11"]}') }}
+    name: ${{ matrix.os }} · node ${{ matrix.node-version }} · mocha ${{ matrix.mocha-version }}
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+
+      - name: Setup
+        uses: ./.github/actions/setup
+        with:
+          node-version: ${{ matrix.node-version }}
+
+      - name: Packaging Tests
+        run: npm run build && npm run tests:packaging:artefact && npm run tests:packaging:mocha
+        env:
+          MOCHA_VERSION: ${{ matrix.mocha-version }}
+          TYPES_MOCHA_VERSION: ${{ matrix.types-mocha-version }}
+
+  vitest:
+    runs-on: ${{ matrix.os }}-latest
+    strategy:
+      fail-fast: false
+      # Vitest ships its own types, so there is no types axis.
+      matrix: >-
+        ${{ inputs.full-matrix
+        && fromJSON('{"os": ["ubuntu", "macos"], "node-version": ["24.22.1", "24"], "vitest-version": ["5.0.1", "5"]}')
+        || fromJSON('{"os": ["ubuntu"], "node-version": ["24"], "vitest-version": ["5"]}') }}
+    name: ${{ matrix.os }} · node ${{ matrix.node-version }} · vitest ${{ matrix.vitest-version }}
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+
+      - name: Setup
+        uses: ./.github/actions/setup
+        with:
+          node-version: ${{ matrix.node-version }}
+
+      - name: Packaging Tests
+        run: npm run build && npm run tests:packaging:artefact && npm run tests:packaging:vitest
+        env:
+          VITEST_VERSION: ${{ matrix.vitest-version }}
+
+  playwright:
+    runs-on: ${{ matrix.os }}-latest
+    strategy:
+      fail-fast: false
+      # Playwright ships its own types, so there is no types axis.
+      matrix: >-
+        ${{ inputs.full-matrix
+        && fromJSON('{"os": ["ubuntu", "macos"], "node-version": ["24.22.1", "24"], "playwright-version": ["1.63.0", "1"]}')
+        || fromJSON('{"os": ["ubuntu"], "node-version": ["24"], "playwright-version": ["1"]}') }}
+    name: ${{ matrix.os }} · node ${{ matrix.node-version }} · playwright ${{ matrix.playwright-version }}
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+
+      - name: Setup
+        uses: ./.github/actions/setup
+        with:
+          node-version: ${{ matrix.node-version }}
+
+      - name: Packaging Tests
+        run: npm run build && npm run tests:packaging:artefact && npm run tests:packaging:playwright
+        env:
+          PLAYWRIGHT_VERSION: ${{ matrix.playwright-version }}
+
+  wdio:
+    runs-on: ${{ matrix.os }}-latest
+    strategy:
+      fail-fast: false
+      # The testrunner's Mocha framework brings Mocha's types, so there is no types axis.
+      matrix: >-
+        ${{ inputs.full-matrix
+        && fromJSON('{"os": ["ubuntu", "macos"], "node-version": ["24.22.1", "24"], "wdio-version": ["9.33.1"]}')
+        || fromJSON('{"os": ["ubuntu"], "node-version": ["24"], "wdio-version": ["9.33.1"]}') }}
+    name: ${{ matrix.os }} · node ${{ matrix.node-version }} · wdio ${{ matrix.wdio-version }}
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+
+      - name: Setup
+        uses: ./.github/actions/setup
+        with:
+          node-version: ${{ matrix.node-version }}
+
+      - name: Packaging Tests
+        run: npm run build && npm run tests:packaging:artefact && npm run tests:packaging:wdio
+        env:
+          WDIO_VERSION: ${{ matrix.wdio-version }}

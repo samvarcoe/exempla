@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../../../node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "packageManager": "npm",
+  "ignorePatterns": [
+    "/*",
+    "!/adapters",
+    "!/package.json"
+  ],
+  "reporters": [
+    "html",
+    "json",
+    "clear-text",
+    "progress"
+  ],
+  "coverageAnalysis": "perTest",
+  "thresholds": {
+    "high": 100,
+    "low": 100,
+    "break": 100
+  },
+  "testRunner": "mocha",
+  "mochaOptions": {
+    "config": "./adapters/mutation-gate/tests/acceptance/fixtures/no-coverage/.mocharc.json"
+  },
+  "mutate": [
+    "./adapters/mutation-gate/tests/acceptance/fixtures/no-coverage/src/subject.ts:4-4",
+    "./adapters/mutation-gate/tests/acceptance/fixtures/no-coverage/src/subject.ts:7-7"
+  ],
+  "htmlReporter": {
+    "fileName": "output/mutation-gate/no-coverage.html"
+  },
+  "jsonReporter": {
+    "fileName": "output/mutation-gate/no-coverage.json"
+  }
+}

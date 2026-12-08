@@ -1,0 +1,39 @@
+{
+  "name": "exempla-example-mocha",
+  "description": "A complete, runnable Exempla consumer project on the Mocha CLI",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.22.1"
+  },
+  "imports": {
+    "#auth-service": {
+      "broken": "./src/broken/auth-service.ts",
+      "default": "./src/working/auth-service.ts"
+    },
+    "#mail-catcher": {
+      "broken": "./src/broken/mail-catcher.ts",
+      "default": "./src/working/mail-catcher.ts"
+    }
+  },
+  "scripts": {
+    "test": "mocha",
+    "test:broken": "mocha --conditions=broken",
+    "test:parallel": "mocha --parallel",
+    "report": "node report.ts",
+    "lint": "eslint",
+    "typecheck": "tsc && tsc --customConditions broken"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "@types/chai": "^5.2.3",
+    "@types/mocha": "^10.0.0",
+    "@types/node": "^24.0.0",
+    "chai": "^6.2.2",
+    "eslint": "^10.0.0",
+    "exempla": "^0.9.0",
+    "mocha": "^11.0.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.0.0"
+  }
+}

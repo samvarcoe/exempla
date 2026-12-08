@@ -1,0 +1,9 @@
+# Contested decisions
+
+Settled decisions a review has challenged. Each behaves as designed and is documented. An entry stays here until the decision is either reaffirmed, with the challenge answered in its design doc, or reversed through an issue of its own.
+
+| Decision | Recorded in | Challenge | What reversing it would mean |
+|---|---|---|---|
+| **Native options pass through as given**, including Vitest's `skip`, `only`, `todo`, `fails`, `repeats` and `concurrent` | [Test API design](../core/design/test-api.md#story-native-tests); [test API reference](../docs/reference/test-api.md) | Options that change a test's result pass the type checker and the run, so the report can disagree with the runner. Exempla already refuses runner settings it cannot honour | Remove the result-changing options from `NativeOptions` and refuse them at registration |
+| **No default record.** The record is off unless configured. The gate part of this entry is settled: no shipped gate, because the runner's exit code is the verdict ([the status and the exit code](../docs/reference/acceptance-report.md#the-status-and-the-exit-code)). The renderer part is settled too: Exempla ships the [HTML report](../tools/html-report/design.md) | [Acceptance report design](../core/design/acceptance-report.md), Out of Scope | The mirror asks a project to organise its tests around the specification, which strengthens the case for a record on by default. The HTML report needs a record, so a project with none configured has no page to read | A default `executionRecordFile` |
+| **The Vitest plugin refuses `sequence.hooks` other than `'list'`** rather than setting it | [Supported runners design](../core/design/supported-runners.md); [Vitest default hook order](./issues/vitest-default-hook-order.md) | Every Vitest user meets the refusal on first run, and the plugin's `config()` already adds `setupFiles` | Set `'list'` in `config()` and refuse only an explicit conflicting value |

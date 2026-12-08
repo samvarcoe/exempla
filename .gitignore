@@ -1,0 +1,13 @@
+node_modules
+.DS_Store
+**/.DS_Store
+test.ts
+.env
+output
+dist/
+spike/
+.tmp
+.stryker-tmp/
+.vscode
+adapters/mutation-gate/tests/acceptance/fixtures/*/mutation-tests.txt
+.claude/

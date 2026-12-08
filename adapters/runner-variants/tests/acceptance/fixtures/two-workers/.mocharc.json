@@ -1,0 +1,6 @@
+{
+    "require": ["../../../../src/runner-variants.ts"],
+    "ui": "runner-variants",
+    "jobs": 2,
+    "timeout": 10000
+}

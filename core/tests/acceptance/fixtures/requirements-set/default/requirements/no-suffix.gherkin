@@ -1,0 +1,3 @@
+# Fixture: test input for requirements/requirements-set.feature — a well-formed file under the requirements root without the requirements suffix
+Feature: Requirements Set No Suffix
+  Scenario: A scenario without the requirements suffix

@@ -1,0 +1,5 @@
+{
+    "spec": ["./adapters/mutation-gate/tests/acceptance/specs/**/*.spec.ts"],
+    "timeout": 600000,
+    "reporter": "spec"
+}

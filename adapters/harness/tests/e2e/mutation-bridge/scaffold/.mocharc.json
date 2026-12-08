@@ -1,0 +1,5 @@
+{
+    "require": ["./adapters/runner-variants/src/runner-variants.ts"],
+    "ui": "runner-variants",
+    "spec": ["./adapters/harness/tests/e2e/mutation-bridge/scaffold/**/*.spec.ts"]
+}

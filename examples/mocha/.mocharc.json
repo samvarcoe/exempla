@@ -1,0 +1,4 @@
+{
+    "require": ["./setup.ts", "exempla/mocha"],
+    "spec": ["tests/**/*.spec.ts"]
+}

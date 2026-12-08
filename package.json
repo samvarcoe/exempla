@@ -1,21 +1,242 @@
 {
   "name": "exempla",
-  "version": "0.0.1",
-  "description": "An acceptance test runner for Specification by Example",
+  "description": "Bind tests to Gherkin feature files to create executable specifications with no step definitions. A plugin for Mocha, Vitest, Playwright and WebdriverIO.",
+  "version": "0.9.0",
+  "type": "module",
+  "license": "MIT",
+  "author": "Samuel Varcoe",
+  "homepage": "https://github.com/samvarcoe/exempla#readme",
   "keywords": [
-    "sbe",
-    "specification-by-example",
-    "acceptance-testing",
     "bdd",
     "gherkin",
-    "examples"
+    "cucumber",
+    "executable-specifications",
+    "specification-by-example",
+    "acceptance-testing",
+    "living-documentation",
+    "feature-files",
+    "mocha",
+    "vitest",
+    "playwright",
+    "webdriverio",
+    "typescript"
   ],
-  "author": "Samuel Varcoe",
-  "license": "UNLICENSED",
   "engines": {
-    "node": ">=18"
+    "node": ">=24.22.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samvarcoe/exempla.git"
+  },
+  "imports": {
+    "#exempla": "./core/src/index.ts",
+    "#exempla/mocha": "./core/src/entry-points/mocha.ts",
+    "#exempla/playwright": "./core/src/entry-points/playwright.ts",
+    "#exempla/vitest": "./core/src/entry-points/vitest.ts",
+    "#exempla/wdio": "./core/src/entry-points/wdio.ts",
+    "#utils/gherkin": "./utils/gherkin/src/index.ts",
+    "#utils/logger": "./utils/logger/src/index.ts",
+    "#utils/serialiser": "./utils/serialiser/src/index.ts"
+  },
+  "main": "./dist/core/src/index.js",
+  "types": "./dist/core/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/core/src/index.d.ts",
+      "default": "./dist/core/src/index.js"
+    },
+    "./mocha": {
+      "types": "./dist/core/src/entry-points/mocha.d.ts",
+      "default": "./dist/core/src/entry-points/mocha.js"
+    },
+    "./vitest": {
+      "types": "./dist/core/src/entry-points/vitest.d.ts",
+      "default": "./dist/core/src/entry-points/vitest.js"
+    },
+    "./playwright": {
+      "types": "./dist/core/src/entry-points/playwright.d.ts",
+      "default": "./dist/core/src/entry-points/playwright.js"
+    },
+    "./wdio": {
+      "types": "./dist/core/src/entry-points/wdio.d.ts",
+      "default": "./dist/core/src/entry-points/wdio.js"
+    },
+    "./html-report": {
+      "types": "./dist/tools/html-report/src/index.d.ts",
+      "default": "./dist/tools/html-report/src/index.js"
+    }
   },
   "files": [
-    "README.md"
-  ]
+    "dist/core/src",
+    "dist/utils/gherkin/src",
+    "dist/utils/logger/src",
+    "dist/utils/serialiser/src",
+    "dist/adapters/driver/src",
+    "dist/tools/html-report/src",
+    "core/src",
+    "utils/gherkin/src",
+    "utils/logger/src",
+    "utils/serialiser/src",
+    "adapters/driver/src",
+    "tools/html-report/src"
+  ],
+  "scripts": {
+    "clean": "rm -rf dist",
+    "build": "npm run clean && tsc",
+    "lint": "npx eslint",
+    "prepare": "husky",
+    "core:tests:acceptance": "VARIANTS=mocha,vitest,playwright,wdio npm run core:tests:acceptance:run",
+    "core:tests:acceptance:mocha": "VARIANTS=mocha npm run core:tests:acceptance:run",
+    "core:tests:acceptance:mocha:serial": "VARIANTS=mocha:serial npm run core:tests:acceptance:run",
+    "core:tests:acceptance:mocha:parallel": "VARIANTS=mocha:parallel npm run core:tests:acceptance:run",
+    "core:tests:acceptance:vitest": "VARIANTS=vitest npm run core:tests:acceptance:run",
+    "core:tests:acceptance:vitest:serial": "VARIANTS=vitest:serial npm run core:tests:acceptance:run",
+    "core:tests:acceptance:vitest:parallel": "VARIANTS=vitest:parallel npm run core:tests:acceptance:run",
+    "core:tests:acceptance:vitest:concurrent": "VARIANTS=vitest:concurrent npm run core:tests:acceptance:run",
+    "core:tests:acceptance:vitest:non-isolated": "VARIANTS=vitest:non-isolated npm run core:tests:acceptance:run",
+    "core:tests:acceptance:vitest:threads": "VARIANTS=vitest:threads npm run core:tests:acceptance:run",
+    "core:tests:acceptance:playwright": "VARIANTS=playwright npm run core:tests:acceptance:run",
+    "core:tests:acceptance:playwright:serial": "VARIANTS=playwright:serial npm run core:tests:acceptance:run",
+    "core:tests:acceptance:playwright:parallel": "VARIANTS=playwright:parallel npm run core:tests:acceptance:run",
+    "core:tests:acceptance:playwright:fully-parallel": "VARIANTS=playwright:fully-parallel npm run core:tests:acceptance:run",
+    "core:tests:acceptance:wdio": "VARIANTS=wdio npm run core:tests:acceptance:run",
+    "core:tests:acceptance:wdio:serial": "VARIANTS=wdio:serial npm run core:tests:acceptance:run",
+    "core:tests:acceptance:wdio:parallel": "VARIANTS=wdio:parallel npm run core:tests:acceptance:run",
+    "core:tests:acceptance:run": "NODE_COMPILE_CACHE=$PWD/.tmp/compile-cache/suites npx mocha --config core/.mocharc.json",
+    "tools:tests:acceptance": "VARIANTS=mocha,vitest,playwright,wdio npm run tools:tests:acceptance:run",
+    "tools:tests:acceptance:mocha": "VARIANTS=mocha npm run tools:tests:acceptance:run",
+    "tools:tests:acceptance:mocha:serial": "VARIANTS=mocha:serial npm run tools:tests:acceptance:run",
+    "tools:tests:acceptance:mocha:parallel": "VARIANTS=mocha:parallel npm run tools:tests:acceptance:run",
+    "tools:tests:acceptance:vitest": "VARIANTS=vitest npm run tools:tests:acceptance:run",
+    "tools:tests:acceptance:vitest:serial": "VARIANTS=vitest:serial npm run tools:tests:acceptance:run",
+    "tools:tests:acceptance:vitest:parallel": "VARIANTS=vitest:parallel npm run tools:tests:acceptance:run",
+    "tools:tests:acceptance:vitest:concurrent": "VARIANTS=vitest:concurrent npm run tools:tests:acceptance:run",
+    "tools:tests:acceptance:vitest:non-isolated": "VARIANTS=vitest:non-isolated npm run tools:tests:acceptance:run",
+    "tools:tests:acceptance:vitest:threads": "VARIANTS=vitest:threads npm run tools:tests:acceptance:run",
+    "tools:tests:acceptance:playwright": "VARIANTS=playwright npm run tools:tests:acceptance:run",
+    "tools:tests:acceptance:playwright:serial": "VARIANTS=playwright:serial npm run tools:tests:acceptance:run",
+    "tools:tests:acceptance:playwright:parallel": "VARIANTS=playwright:parallel npm run tools:tests:acceptance:run",
+    "tools:tests:acceptance:playwright:fully-parallel": "VARIANTS=playwright:fully-parallel npm run tools:tests:acceptance:run",
+    "tools:tests:acceptance:wdio": "VARIANTS=wdio npm run tools:tests:acceptance:run",
+    "tools:tests:acceptance:wdio:serial": "VARIANTS=wdio:serial npm run tools:tests:acceptance:run",
+    "tools:tests:acceptance:wdio:parallel": "VARIANTS=wdio:parallel npm run tools:tests:acceptance:run",
+    "tools:tests:acceptance:run": "NODE_COMPILE_CACHE=$PWD/.tmp/compile-cache/suites npx mocha --config tools/.mocharc.json",
+    "core:tests:mutation": "rm -rf .tmp/compile-cache/mutation && NODE_COMPILE_CACHE=$PWD/.tmp/compile-cache/mutation VARIANTS=mocha,vitest,playwright,wdio node adapters/mutation-gate/src/gate.ts core/stryker.config.json",
+    "core:tests:mutation:direct": "rm -rf .tmp/compile-cache/mutation && NODE_COMPILE_CACHE=$PWD/.tmp/compile-cache/mutation npx stryker run core/stryker.config.json",
+    "adapters:tests:acceptance": "npm run adapters:tests:acceptance:run",
+    "adapters:tests:acceptance:mocha": "VARIANTS=mocha npm run adapters:tests:acceptance:run",
+    "adapters:tests:acceptance:mocha:serial": "VARIANTS=mocha:serial npm run adapters:tests:acceptance:run",
+    "adapters:tests:acceptance:mocha:parallel": "VARIANTS=mocha:parallel npm run adapters:tests:acceptance:run",
+    "adapters:tests:acceptance:vitest": "VARIANTS=vitest npm run adapters:tests:acceptance:run",
+    "adapters:tests:acceptance:vitest:serial": "VARIANTS=vitest:serial npm run adapters:tests:acceptance:run",
+    "adapters:tests:acceptance:vitest:parallel": "VARIANTS=vitest:parallel npm run adapters:tests:acceptance:run",
+    "adapters:tests:acceptance:vitest:concurrent": "VARIANTS=vitest:concurrent npm run adapters:tests:acceptance:run",
+    "adapters:tests:acceptance:vitest:non-isolated": "VARIANTS=vitest:non-isolated npm run adapters:tests:acceptance:run",
+    "adapters:tests:acceptance:vitest:threads": "VARIANTS=vitest:threads npm run adapters:tests:acceptance:run",
+    "adapters:tests:acceptance:playwright": "VARIANTS=playwright npm run adapters:tests:acceptance:run",
+    "adapters:tests:acceptance:playwright:serial": "VARIANTS=playwright:serial npm run adapters:tests:acceptance:run",
+    "adapters:tests:acceptance:playwright:parallel": "VARIANTS=playwright:parallel npm run adapters:tests:acceptance:run",
+    "adapters:tests:acceptance:playwright:fully-parallel": "VARIANTS=playwright:fully-parallel npm run adapters:tests:acceptance:run",
+    "adapters:tests:acceptance:wdio": "VARIANTS=wdio npm run adapters:tests:acceptance:run",
+    "adapters:tests:acceptance:wdio:serial": "VARIANTS=wdio:serial npm run adapters:tests:acceptance:run",
+    "adapters:tests:acceptance:wdio:parallel": "VARIANTS=wdio:parallel npm run adapters:tests:acceptance:run",
+    "adapters:tests:acceptance:run": "NODE_COMPILE_CACHE=$PWD/.tmp/compile-cache/suites npx mocha --config adapters/.mocharc.json",
+    "adapters:tests:mutation": "rm -rf .tmp/compile-cache/mutation && NODE_COMPILE_CACHE=$PWD/.tmp/compile-cache/mutation VARIANTS=mocha,vitest,playwright,wdio node adapters/mutation-gate/src/gate.ts adapters/stryker.config.json",
+    "adapters:tests:mutation:direct": "rm -rf .tmp/compile-cache/mutation && NODE_COMPILE_CACHE=$PWD/.tmp/compile-cache/mutation npx stryker run adapters/stryker.config.json",
+    "adapters:tests:mutation-bridge": "node adapters/harness/tests/e2e/mutation-bridge/run.ts",
+    "adapters:tests:mutation-gate": "npx mocha --config adapters/mutation-gate/tests/acceptance/.mocharc.json",
+    "utils:tests:acceptance": "npx mocha --config utils/.mocharc.json",
+    "utils:tests:mutation": "npx stryker run utils/stryker.config.json",
+    "tests:packaging": "npm run build && npm run tests:packaging:artefact && npm run tests:packaging:mocha && npm run tests:packaging:vitest && npm run tests:packaging:playwright && npm run tests:packaging:wdio",
+    "tests:packaging:artefact": "npx mocha --config tests/packaging/.mocharc.json tests/packaging/artefact.spec.ts",
+    "tests:packaging:mocha": "npm run tests:packaging:mocha:serial && npm run tests:packaging:mocha:parallel",
+    "tests:packaging:mocha:serial": "VARIANT_RUNNER=mocha VARIANT_MODE=serial npm run tests:packaging:runner-variant",
+    "tests:packaging:mocha:parallel": "VARIANT_RUNNER=mocha VARIANT_MODE=parallel npm run tests:packaging:runner-variant",
+    "tests:packaging:vitest": "npm run tests:packaging:vitest:serial && npm run tests:packaging:vitest:parallel && npm run tests:packaging:vitest:concurrent && npm run tests:packaging:vitest:non-isolated && npm run tests:packaging:vitest:threads",
+    "tests:packaging:vitest:serial": "VARIANT_RUNNER=vitest VARIANT_MODE=serial npm run tests:packaging:runner-variant",
+    "tests:packaging:vitest:parallel": "VARIANT_RUNNER=vitest VARIANT_MODE=parallel npm run tests:packaging:runner-variant",
+    "tests:packaging:vitest:concurrent": "VARIANT_RUNNER=vitest VARIANT_MODE=concurrent npm run tests:packaging:runner-variant",
+    "tests:packaging:vitest:non-isolated": "VARIANT_RUNNER=vitest VARIANT_MODE=non-isolated npm run tests:packaging:runner-variant",
+    "tests:packaging:vitest:threads": "VARIANT_RUNNER=vitest VARIANT_MODE=threads npm run tests:packaging:runner-variant",
+    "tests:packaging:playwright": "npm run tests:packaging:playwright:serial && npm run tests:packaging:playwright:parallel && npm run tests:packaging:playwright:fully-parallel",
+    "tests:packaging:playwright:serial": "VARIANT_RUNNER=playwright VARIANT_MODE=serial npm run tests:packaging:runner-variant",
+    "tests:packaging:playwright:parallel": "VARIANT_RUNNER=playwright VARIANT_MODE=parallel npm run tests:packaging:runner-variant",
+    "tests:packaging:playwright:fully-parallel": "VARIANT_RUNNER=playwright VARIANT_MODE=fully-parallel npm run tests:packaging:runner-variant",
+    "tests:packaging:wdio": "npm run tests:packaging:wdio:serial && npm run tests:packaging:wdio:parallel",
+    "tests:packaging:wdio:serial": "VARIANT_RUNNER=wdio VARIANT_MODE=serial npm run tests:packaging:runner-variant",
+    "tests:packaging:wdio:parallel": "VARIANT_RUNNER=wdio VARIANT_MODE=parallel npm run tests:packaging:runner-variant",
+    "tests:packaging:runner-variant": "npx mocha --config tests/packaging/.mocharc.json tests/packaging/example.spec.ts",
+    "tests:binding": "npx mocha --config tests/binding/.mocharc.json",
+    "tests:performance": "node ./tests/performance/performance.ts",
+    "tests:performance:gated": "VARIANTS=mocha:serial,mocha:parallel,vitest:concurrent node ./tests/performance/performance.ts",
+    "tests:fixture-paths": "node tests/fixture-paths.ts"
+  },
+  "lint-staged": {
+    "./**/*.{ts,js}": [
+      "eslint --fix"
+    ]
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@stryker-mutator/api": "9.6.1",
+    "@stryker-mutator/core": "9.6.1",
+    "@stryker-mutator/mocha-runner": "9.6.1",
+    "@stryker-mutator/typescript-checker": "9.6.1",
+    "@stylistic/eslint-plugin": "5.10.0",
+    "@types/chai": "5.2.3",
+    "@types/mocha": "^10.0.0",
+    "@types/node": "25.3.5",
+    "@types/sinon": "^22.0.0",
+    "@wdio/cli": "9.33.1",
+    "@wdio/local-runner": "9.33.1",
+    "@wdio/mocha-framework": "9.33.1",
+    "@wdio/reporter": "9.33.1",
+    "@wdio/types": "9.33.1",
+    "chai": "6.2.2",
+    "eslint": "9.39.3",
+    "expect-type": "1.4.0",
+    "expect-webdriverio": "7.0.1",
+    "husky": "9.1.7",
+    "lint-staged": "16.3.2",
+    "mocha": "^11.0.0",
+    "mutation-testing-elements": "3.7.3",
+    "mutation-testing-metrics": "3.7.3",
+    "sinon": "^22.0.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.56.1",
+    "vitest": "5.0.2"
+  },
+  "dependencies": {
+    "@cucumber/gherkin": "39.0.0",
+    "@cucumber/messages": "32.2.0",
+    "@cucumber/tag-expressions": "9.1.0"
+  },
+  "peerDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/mocha": "^10.0.0",
+    "@wdio/mocha-framework": "^9.33.1",
+    "expect-webdriverio": "^7.0.1",
+    "mocha": "^10.3.0 || ^11.0.0",
+    "vitest": "^5.0.1"
+  },
+  "peerDependenciesMeta": {
+    "@playwright/test": {
+      "optional": true
+    },
+    "@types/mocha": {
+      "optional": true
+    },
+    "@wdio/mocha-framework": {
+      "optional": true
+    },
+    "expect-webdriverio": {
+      "optional": true
+    },
+    "mocha": {
+      "optional": true
+    },
+    "vitest": {
+      "optional": true
+    }
+  }
 }

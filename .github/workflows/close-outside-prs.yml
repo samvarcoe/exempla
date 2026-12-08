@@ -1,0 +1,27 @@
+name: Close Outside Pull Requests
+
+# A fork's `pull_request` run gets a read-only token, so this runs on
+# `pull_request_target`, whose token can write. Never check out the pull
+# request's code here.
+on:
+  pull_request_target:
+    types: [opened, reopened]
+
+permissions:
+  pull-requests: write
+
+jobs:
+  close:
+    # On a personal repository, the owner and the collaborators are everyone with write access.
+    if: ${{ !contains(fromJSON('["OWNER", "COLLABORATOR"]'), github.event.pull_request.author_association) }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Close Pull Request
+        run: gh pr close "$PR_URL" --comment "$MESSAGE"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          MESSAGE: >-
+            Thank you for your interest in Exempla. The project does not accept
+            outside contributions at the moment, so this pull request has been
+            closed automatically.

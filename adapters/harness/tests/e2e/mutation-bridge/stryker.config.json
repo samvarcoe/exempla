@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../../../node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "packageManager": "npm",
+  "reporters": [
+    "json",
+    "progress"
+  ],
+  "coverageAnalysis": "perTest",
+  "testRunner": "mocha",
+  "mochaOptions": {
+    "config": "./adapters/harness/tests/e2e/mutation-bridge/scaffold/.mocharc.json"
+  },
+  "mutate": [
+    "./adapters/harness/tests/e2e/mutation-bridge/fixture/src/subject.ts"
+  ],
+  "jsonReporter": {
+    "fileName": "output/mutation/mutation-bridge.json"
+  }
+}

@@ -1,0 +1,1200 @@
+[mocha:parallel] Driver A cancelled skip leaves the test's verdict to what its function does next Skip cancelled before the function throws | -
+[mocha:parallel] Driver A collected suite is handed the file it belongs to Suite callback reading its file | -
+[mocha:parallel] Driver A function called through the driver is handed the caller's helpers among the test's native arguments Function called with the caller's helpers | -
+[mocha:parallel] Driver A skip stops the current test as not run Test skipped partway through its function | -
+[mocha:parallel] Driver Argument names are read by the framework's own rule Function asking for native arguments | -
+[mocha:parallel] Driver Argument names are read by the framework's own rule Function asking for native arguments in a form the framework refuses | -
+[mocha:parallel] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function destructuring only the caller's names | -
+[mocha:parallel] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function taking no parameter | -
+[mocha:parallel] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function with an empty destructuring before the per-test context | -
+[mocha:parallel] Driver Driver suites are the framework's own suites Suite at the top level | -
+[mocha:parallel] Driver Driver suites are the framework's own suites Suite nested inside another | -
+[mocha:parallel] Driver Driver tests are the framework's own tests Test using its native arguments | -
+[mocha:parallel] Driver Driver tests are the framework's own tests Test whose function completes | -
+[mocha:parallel] Driver Driver tests are the framework's own tests Test whose function throws | -
+[mocha:parallel] Driver Every hook execution resolves to the test it serves Hooks resolving their test | -
+[mocha:parallel] Driver Fixtures reach only the driver their runner's configuration sets Fixture loaded where no driver is set | killer
+[mocha:parallel] Driver Native options govern a test as they govern a native test Test registered with a native option | -
+[mocha:parallel] Driver Placeholder tests are never run Placeholder test beside a running test | -
+[mocha:parallel] Driver Skipped suites are registered but never entered Skipped suite beside a running test | -
+[mocha:parallel] Driver Tests are handed the native arguments their argument names ask for Test asking for native arguments its function does not name | -
+[mocha:parallel] Driver The driver reports the failures held against a test since its function started Expected failure whose checks all pass | -
+[mocha:parallel] Driver The driver reports the failures held against a test since its function started Function whose checks all pass | -
+[mocha:parallel] Driver The driver reports the failures held against a test since its function started Function with a failed soft assertion | -
+[mocha:parallel] Driver The driver reports the failures held against a test since its function started Function with several failed soft assertions | -
+[mocha:parallel] Driver The driver reports the failures held against a test since its function started Soft assertion failing in a before-each hook | -
+[mocha:parallel] Driver The driver reports the failures held against a test since its function started Soft assertion failing on an earlier attempt | -
+[mocha:parallel] Driver The driver reports the skip the framework holds against a test Skip with a reason | -
+[mocha:parallel] Driver The driver reports the skip the framework holds against a test Skip without a reason | -
+[mocha:parallel] Driver The driver reports the skip the framework holds against a test Throw other than a skip | -
+[mocha:parallel] Driver The test-ended hook runs before later after-each hooks in its suite After-each hook in a nested suite | -
+[mocha:parallel] Driver The test-ended hook runs before later after-each hooks in its suite After-each hook registered after the callback | -
+[mocha:parallel] Driver The test-ended hook runs for each test when the framework is done with its function Function that throws | -
+[mocha:parallel] Driver The test-ended hook runs for each test when the framework is done with its function Function the framework cuts short | -
+[mocha:parallel] Driver The test-ended hook runs for each test when the framework is done with its function Placeholder test beside a test-ended hook | -
+[mocha:parallel] Driver The test-ended hook runs for each test when the framework is done with its function Tests in nested suites | -
+[mocha:parallel] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth directly under the top-level suite | -
+[mocha:parallel] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth inside a doubly nested suite | -
+[mocha:parallel] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth inside a nested suite | -
+[mocha:parallel] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth outside any suite | -
+[mocha:parallel] Evidence Every test the runner reports appears in the evidence exactly once Tests sharing a name in different suites | -
+[mocha:parallel] Evidence Every test the runner reports appears in the evidence exactly once Tests spread across several files | -
+[mocha:parallel] Evidence Hooks leave no verdicts of their own Run whose test files register hooks | -
+[mocha:parallel] Evidence Hooks leave no verdicts of their own Suite whose hook fails before its tests | -
+[mocha:parallel] Evidence Skipped tests are reported as skipped Skipped test declared skipped | -
+[mocha:parallel] Evidence Skipped tests are reported as skipped Skipped test that skips itself partway through its function | -
+[mocha:parallel] Evidence Skipped tests are reported as skipped Test that skips itself with a reason | -
+[mocha:parallel] Evidence Verdicts report the state the runner assigned Test whose function completes | -
+[mocha:parallel] Evidence Verdicts report the state the runner assigned Test whose function throws | -
+[mocha:parallel] Evidence Verdicts report the state the runner assigned Test whose function throws a value with no message | -
+[mocha:parallel] Harness A run executes on the variant the launch's environment names Project whose configuration contradicts the execution mode | -
+[mocha:parallel] Harness A run executes on the variant the launch's environment names Variant named by the caller's environment | -
+[mocha:parallel] Harness A run executes on the variant the launch's environment names Variant named in the environment given to runTests | -
+[mocha:parallel] Harness A run executes the hooks its test files register Hooks at every scope | -
+[mocha:parallel] Harness A tracepoint is recorded only in a run the harness launched Tracepoint recorded outside a launched run | -
+[mocha:parallel] Harness Hooks registered through the harness are the launched runner's own hooks Hooks registered through the harness at every scope | -
+[mocha:parallel] Harness One run cannot affect the result of another Run following a completed run | -
+[mocha:parallel] Harness One run cannot affect the result of another Run following one launched with environment variables | -
+[mocha:parallel] Harness The harness names the test a test function serves Test functions reading their test's name | -
+[mocha:parallel] Harness The harness supplies a native option the running framework governs tests by Runner whose framework takes no native options | -
+[mocha:parallel] Harness The harness supplies a native option the running framework governs tests by Test registered with the supplied native option | -
+[mocha:parallel] Harness The project's configuration governs the run Configuration loading a setup file | -
+[mocha:parallel] Harness The project's configuration governs the run Configuration selecting the run's files | -
+[mocha:parallel] Harness The project's configuration governs the run Configuration setting a run option | -
+[mocha:parallel] Harness The project's configuration governs the run Paths relative to the project | -
+[mocha:parallel] Harness What the harness is given reaches the run Run naming several test files | -
+[mocha:parallel] Harness What the harness is given reaches the run Run with environment variables | -
+[mocha:parallel] Harness runTests returns what the run produced Run containing a failing test | -
+[mocha:parallel] Harness runTests returns what the run produced Run whose tests all pass | -
+[mocha:parallel] Harness runTests returns what the run produced Test files recording tracepoints | -
+[mocha:parallel] Harness runTests throws if the run fails outside its tests Environment naming no variant a runner matching none | -
+[mocha:parallel] Harness runTests throws if the run fails outside its tests Environment naming no variant an execution mode the runner does not offer | -
+[mocha:parallel] Harness runTests throws if the run fails outside its tests Environment naming no variant no execution mode | -
+[mocha:parallel] Harness runTests throws if the run fails outside its tests Environment naming no variant no runner | -
+[mocha:parallel] Harness runTests throws if the run fails outside its tests Project that does not exist | -
+[mocha:parallel] Harness runTests throws if the run fails outside its tests Project without configuration in the form a consumer writes configuration only in another form its runner accepts | -
+[mocha:parallel] Harness runTests throws if the run fails outside its tests Project without configuration in the form a consumer writes no configuration at all | -
+[mocha:parallel] Harness runTests throws if the run fails outside its tests Run with no test files | -
+[mocha:parallel] Harness runTests throws if the run fails outside its tests Runner process killed by a signal | -
+[mocha:parallel] Harness runTests throws if the run fails outside its tests Test file that does not exist | -
+[mocha:parallel] Harness runTests throws if the run fails outside its tests Test file that throws a value with no message as it loads | -
+[mocha:parallel] Harness runTests throws if the run fails outside its tests Test file that throws as it loads at the top level | -
+[mocha:parallel] Harness runTests throws if the run fails outside its tests Test file that throws as it loads in a suite callback as it registers | -
+[mocha:parallel] Harness runTests throws if the run fails outside its tests Tracepoints recorded before the run failed kills its own process with a signal | -
+[mocha:parallel] Harness runTests throws if the run fails outside its tests Tracepoints recorded before the run failed throws as it loads | -
+[mocha:parallel] Mutation Bridge Dry-run coverage is gathered from every process Dry run across several test files | -
+[mocha:parallel] Mutation Bridge Dry-run coverage is gathered from every process Dry run the runner did not conclude | -
+[mocha:parallel] Mutation Bridge Every process in a mutant run shares its mutant and hit count Mutant run across several test files | -
+[mocha:parallel] Mutation Bridge Mutation runs require the runner-variant interface Mutation run registered for one variant | -
+[mocha:parallel] Mutation Bridge Nothing of the bridge is visible outside a bridged run Caller's process after a bridged run | -
+[mocha:parallel] Mutation Bridge Nothing of the bridge is visible outside a bridged run Run outside a mutation run | -
+[mocha:parallel] Runner-Variant Interface Each variant runs the whole suite in isolation Several spec files run on several variants | -
+[mocha:parallel] Runner-Variant Interface Spec files are queued once per variant in a parallel run Several spec files in a parallel run | -
+[mocha:parallel] Runner-Variant Interface The variant list selects which variants run No variant list | -
+[mocha:parallel] Runner-Variant Interface The variant list selects which variants run Variant list naming a runner | -
+[mocha:parallel] Runner-Variant Interface The variant list selects which variants run Variant list naming a runner beside one of its own variants | -
+[mocha:parallel] Runner-Variant Interface The variant list selects which variants run Variant list naming a variant | -
+[mocha:parallel] Runner-Variant Interface The variant list selects which variants run Variant list naming a variant twice | -
+[mocha:parallel] Runner-Variant Interface The variant list selects which variants run Variant list out of the variant matrix's order | -
+[mocha:parallel] Runner-Variant Interface Unknown variant list entries fail the run Variant list with an entry naming nothing a variant list with an entry matching no runner or variant | -
+[mocha:parallel] Runner-Variant Interface Unknown variant list entries fail the run Variant list with an entry naming nothing an empty variant list | -
+[mocha:serial] Driver A cancelled skip leaves the test's verdict to what its function does next Skip cancelled before the function throws | killer
+[mocha:serial] Driver A collected suite is handed the file it belongs to Suite callback reading its file | -
+[mocha:serial] Driver A function called through the driver is handed the caller's helpers among the test's native arguments Function called with the caller's helpers | killer
+[mocha:serial] Driver A skip stops the current test as not run Test skipped partway through its function | -
+[mocha:serial] Driver Argument names are read by the framework's own rule Function asking for native arguments | killer
+[mocha:serial] Driver Argument names are read by the framework's own rule Function asking for native arguments in a form the framework refuses | -
+[mocha:serial] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function destructuring only the caller's names | -
+[mocha:serial] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function taking no parameter | -
+[mocha:serial] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function with an empty destructuring before the per-test context | -
+[mocha:serial] Driver Driver suites are the framework's own suites Suite at the top level | killer
+[mocha:serial] Driver Driver suites are the framework's own suites Suite nested inside another | killer
+[mocha:serial] Driver Driver tests are the framework's own tests Test using its native arguments | -
+[mocha:serial] Driver Driver tests are the framework's own tests Test whose function completes | killer
+[mocha:serial] Driver Driver tests are the framework's own tests Test whose function throws | killer
+[mocha:serial] Driver Every hook execution resolves to the test it serves Hooks resolving their test | -
+[mocha:serial] Driver Fixtures reach only the driver their runner's configuration sets Fixture loaded where no driver is set | killer
+[mocha:serial] Driver Native options govern a test as they govern a native test Test registered with a native option | -
+[mocha:serial] Driver Placeholder tests are never run Placeholder test beside a running test | killer
+[mocha:serial] Driver Skipped suites are registered but never entered Skipped suite beside a running test | killer
+[mocha:serial] Driver Tests are handed the native arguments their argument names ask for Test asking for native arguments its function does not name | -
+[mocha:serial] Driver The driver reports the failures held against a test since its function started Expected failure whose checks all pass | -
+[mocha:serial] Driver The driver reports the failures held against a test since its function started Function whose checks all pass | -
+[mocha:serial] Driver The driver reports the failures held against a test since its function started Function with a failed soft assertion | -
+[mocha:serial] Driver The driver reports the failures held against a test since its function started Function with several failed soft assertions | -
+[mocha:serial] Driver The driver reports the failures held against a test since its function started Soft assertion failing in a before-each hook | -
+[mocha:serial] Driver The driver reports the failures held against a test since its function started Soft assertion failing on an earlier attempt | -
+[mocha:serial] Driver The driver reports the skip the framework holds against a test Skip with a reason | -
+[mocha:serial] Driver The driver reports the skip the framework holds against a test Skip without a reason | -
+[mocha:serial] Driver The driver reports the skip the framework holds against a test Throw other than a skip | -
+[mocha:serial] Driver The test-ended hook runs before later after-each hooks in its suite After-each hook in a nested suite | -
+[mocha:serial] Driver The test-ended hook runs before later after-each hooks in its suite After-each hook registered after the callback | -
+[mocha:serial] Driver The test-ended hook runs for each test when the framework is done with its function Function that throws | killer
+[mocha:serial] Driver The test-ended hook runs for each test when the framework is done with its function Function the framework cuts short | -
+[mocha:serial] Driver The test-ended hook runs for each test when the framework is done with its function Placeholder test beside a test-ended hook | -
+[mocha:serial] Driver The test-ended hook runs for each test when the framework is done with its function Tests in nested suites | -
+[mocha:serial] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth directly under the top-level suite | -
+[mocha:serial] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth inside a doubly nested suite | -
+[mocha:serial] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth inside a nested suite | -
+[mocha:serial] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth outside any suite | -
+[mocha:serial] Evidence Every test the runner reports appears in the evidence exactly once Tests sharing a name in different suites | -
+[mocha:serial] Evidence Every test the runner reports appears in the evidence exactly once Tests spread across several files | -
+[mocha:serial] Evidence Hooks leave no verdicts of their own Run whose test files register hooks | -
+[mocha:serial] Evidence Hooks leave no verdicts of their own Suite whose hook fails before its tests | killer
+[mocha:serial] Evidence Skipped tests are reported as skipped Skipped test declared skipped | -
+[mocha:serial] Evidence Skipped tests are reported as skipped Skipped test that skips itself partway through its function | -
+[mocha:serial] Evidence Skipped tests are reported as skipped Test that skips itself with a reason | -
+[mocha:serial] Evidence Verdicts report the state the runner assigned Test whose function completes | -
+[mocha:serial] Evidence Verdicts report the state the runner assigned Test whose function throws | -
+[mocha:serial] Evidence Verdicts report the state the runner assigned Test whose function throws a value with no message | -
+[mocha:serial] Harness A run executes on the variant the launch's environment names Project whose configuration contradicts the execution mode | -
+[mocha:serial] Harness A run executes on the variant the launch's environment names Variant named by the caller's environment | -
+[mocha:serial] Harness A run executes on the variant the launch's environment names Variant named in the environment given to runTests | -
+[mocha:serial] Harness A run executes the hooks its test files register Hooks at every scope | -
+[mocha:serial] Harness A tracepoint is recorded only in a run the harness launched Tracepoint recorded outside a launched run | -
+[mocha:serial] Harness Hooks registered through the harness are the launched runner's own hooks Hooks registered through the harness at every scope | -
+[mocha:serial] Harness One run cannot affect the result of another Run following a completed run | -
+[mocha:serial] Harness One run cannot affect the result of another Run following one launched with environment variables | -
+[mocha:serial] Harness The harness names the test a test function serves Test functions reading their test's name | -
+[mocha:serial] Harness The harness supplies a native option the running framework governs tests by Runner whose framework takes no native options | -
+[mocha:serial] Harness The harness supplies a native option the running framework governs tests by Test registered with the supplied native option | -
+[mocha:serial] Harness The project's configuration governs the run Configuration loading a setup file | -
+[mocha:serial] Harness The project's configuration governs the run Configuration selecting the run's files | -
+[mocha:serial] Harness The project's configuration governs the run Configuration setting a run option | -
+[mocha:serial] Harness The project's configuration governs the run Paths relative to the project | -
+[mocha:serial] Harness What the harness is given reaches the run Run naming several test files | -
+[mocha:serial] Harness What the harness is given reaches the run Run with environment variables | -
+[mocha:serial] Harness runTests returns what the run produced Run containing a failing test | -
+[mocha:serial] Harness runTests returns what the run produced Run whose tests all pass | -
+[mocha:serial] Harness runTests returns what the run produced Test files recording tracepoints | -
+[mocha:serial] Harness runTests throws if the run fails outside its tests Environment naming no variant a runner matching none | -
+[mocha:serial] Harness runTests throws if the run fails outside its tests Environment naming no variant an execution mode the runner does not offer | -
+[mocha:serial] Harness runTests throws if the run fails outside its tests Environment naming no variant no execution mode | -
+[mocha:serial] Harness runTests throws if the run fails outside its tests Environment naming no variant no runner | -
+[mocha:serial] Harness runTests throws if the run fails outside its tests Project that does not exist | -
+[mocha:serial] Harness runTests throws if the run fails outside its tests Project without configuration in the form a consumer writes configuration only in another form its runner accepts | -
+[mocha:serial] Harness runTests throws if the run fails outside its tests Project without configuration in the form a consumer writes no configuration at all | -
+[mocha:serial] Harness runTests throws if the run fails outside its tests Run with no test files | -
+[mocha:serial] Harness runTests throws if the run fails outside its tests Runner process killed by a signal | -
+[mocha:serial] Harness runTests throws if the run fails outside its tests Test file that does not exist | -
+[mocha:serial] Harness runTests throws if the run fails outside its tests Test file that throws a value with no message as it loads | -
+[mocha:serial] Harness runTests throws if the run fails outside its tests Test file that throws as it loads at the top level | -
+[mocha:serial] Harness runTests throws if the run fails outside its tests Test file that throws as it loads in a suite callback as it registers | -
+[mocha:serial] Harness runTests throws if the run fails outside its tests Tracepoints recorded before the run failed kills its own process with a signal | -
+[mocha:serial] Harness runTests throws if the run fails outside its tests Tracepoints recorded before the run failed throws as it loads | -
+[mocha:serial] Mutation Bridge Dry-run coverage is gathered from every process Dry run across several test files | -
+[mocha:serial] Mutation Bridge Dry-run coverage is gathered from every process Dry run the runner did not conclude | -
+[mocha:serial] Mutation Bridge Every process in a mutant run shares its mutant and hit count Mutant run across several test files | -
+[mocha:serial] Mutation Bridge Mutation runs require the runner-variant interface Mutation run registered for one variant | -
+[mocha:serial] Mutation Bridge Nothing of the bridge is visible outside a bridged run Caller's process after a bridged run | -
+[mocha:serial] Mutation Bridge Nothing of the bridge is visible outside a bridged run Run outside a mutation run | -
+[mocha:serial] Runner-Variant Interface Each variant runs the whole suite in isolation Several spec files run on several variants | -
+[mocha:serial] Runner-Variant Interface Spec files are queued once per variant in a parallel run Several spec files in a parallel run | -
+[mocha:serial] Runner-Variant Interface The variant list selects which variants run No variant list | -
+[mocha:serial] Runner-Variant Interface The variant list selects which variants run Variant list naming a runner | -
+[mocha:serial] Runner-Variant Interface The variant list selects which variants run Variant list naming a runner beside one of its own variants | -
+[mocha:serial] Runner-Variant Interface The variant list selects which variants run Variant list naming a variant | -
+[mocha:serial] Runner-Variant Interface The variant list selects which variants run Variant list naming a variant twice | -
+[mocha:serial] Runner-Variant Interface The variant list selects which variants run Variant list out of the variant matrix's order | -
+[mocha:serial] Runner-Variant Interface Unknown variant list entries fail the run Variant list with an entry naming nothing a variant list with an entry matching no runner or variant | -
+[mocha:serial] Runner-Variant Interface Unknown variant list entries fail the run Variant list with an entry naming nothing an empty variant list | -
+[playwright:fully-parallel] Driver A cancelled skip leaves the test's verdict to what its function does next Skip cancelled before the function throws | killer
+[playwright:fully-parallel] Driver A collected suite is handed the file it belongs to Suite callback reading its file | -
+[playwright:fully-parallel] Driver A function called through the driver is handed the caller's helpers among the test's native arguments Function called with the caller's helpers | -
+[playwright:fully-parallel] Driver A skip stops the current test as not run Test skipped partway through its function | -
+[playwright:fully-parallel] Driver Argument names are read by the framework's own rule Function asking for native arguments | -
+[playwright:fully-parallel] Driver Argument names are read by the framework's own rule Function asking for native arguments in a form the framework refuses | -
+[playwright:fully-parallel] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function destructuring only the caller's names | -
+[playwright:fully-parallel] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function taking no parameter | -
+[playwright:fully-parallel] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function with an empty destructuring before the per-test context | -
+[playwright:fully-parallel] Driver Driver suites are the framework's own suites Suite at the top level | -
+[playwright:fully-parallel] Driver Driver suites are the framework's own suites Suite nested inside another | -
+[playwright:fully-parallel] Driver Driver tests are the framework's own tests Test using its native arguments | -
+[playwright:fully-parallel] Driver Driver tests are the framework's own tests Test whose function completes | -
+[playwright:fully-parallel] Driver Driver tests are the framework's own tests Test whose function throws | -
+[playwright:fully-parallel] Driver Every hook execution resolves to the test it serves Hooks resolving their test | -
+[playwright:fully-parallel] Driver Fixtures reach only the driver their runner's configuration sets Fixture loaded where no driver is set | -
+[playwright:fully-parallel] Driver Native options govern a test as they govern a native test Test registered with a native option | -
+[playwright:fully-parallel] Driver Placeholder tests are never run Placeholder test beside a running test | -
+[playwright:fully-parallel] Driver Skipped suites are registered but never entered Skipped suite beside a running test | -
+[playwright:fully-parallel] Driver Tests are handed the native arguments their argument names ask for Test asking for native arguments its function does not name | -
+[playwright:fully-parallel] Driver The driver reports the failures held against a test since its function started Expected failure whose checks all pass | killer
+[playwright:fully-parallel] Driver The driver reports the failures held against a test since its function started Function whose checks all pass | killer
+[playwright:fully-parallel] Driver The driver reports the failures held against a test since its function started Function with a failed soft assertion | killer
+[playwright:fully-parallel] Driver The driver reports the failures held against a test since its function started Function with several failed soft assertions | -
+[playwright:fully-parallel] Driver The driver reports the failures held against a test since its function started Soft assertion failing in a before-each hook | killer
+[playwright:fully-parallel] Driver The driver reports the failures held against a test since its function started Soft assertion failing on an earlier attempt | -
+[playwright:fully-parallel] Driver The driver reports the skip the framework holds against a test Skip with a reason | killer
+[playwright:fully-parallel] Driver The driver reports the skip the framework holds against a test Skip without a reason | -
+[playwright:fully-parallel] Driver The driver reports the skip the framework holds against a test Throw other than a skip | killer
+[playwright:fully-parallel] Driver The test-ended hook runs before later after-each hooks in its suite After-each hook in a nested suite | -
+[playwright:fully-parallel] Driver The test-ended hook runs before later after-each hooks in its suite After-each hook registered after the callback | -
+[playwright:fully-parallel] Driver The test-ended hook runs for each test when the framework is done with its function Function that throws | -
+[playwright:fully-parallel] Driver The test-ended hook runs for each test when the framework is done with its function Function the framework cuts short | -
+[playwright:fully-parallel] Driver The test-ended hook runs for each test when the framework is done with its function Placeholder test beside a test-ended hook | -
+[playwright:fully-parallel] Driver The test-ended hook runs for each test when the framework is done with its function Tests in nested suites | -
+[playwright:fully-parallel] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth directly under the top-level suite | -
+[playwright:fully-parallel] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth inside a doubly nested suite | -
+[playwright:fully-parallel] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth inside a nested suite | -
+[playwright:fully-parallel] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth outside any suite | -
+[playwright:fully-parallel] Evidence Every test the runner reports appears in the evidence exactly once Tests sharing a name in different suites | -
+[playwright:fully-parallel] Evidence Every test the runner reports appears in the evidence exactly once Tests spread across several files | -
+[playwright:fully-parallel] Evidence Hooks leave no verdicts of their own Run whose test files register hooks | -
+[playwright:fully-parallel] Evidence Hooks leave no verdicts of their own Suite whose hook fails before its tests | -
+[playwright:fully-parallel] Evidence Skipped tests are reported as skipped Skipped test declared skipped | -
+[playwright:fully-parallel] Evidence Skipped tests are reported as skipped Skipped test that skips itself partway through its function | -
+[playwright:fully-parallel] Evidence Skipped tests are reported as skipped Test that skips itself with a reason | killer
+[playwright:fully-parallel] Evidence Verdicts report the state the runner assigned Test whose function completes | killer
+[playwright:fully-parallel] Evidence Verdicts report the state the runner assigned Test whose function throws | -
+[playwright:fully-parallel] Evidence Verdicts report the state the runner assigned Test whose function throws a value with no message | -
+[playwright:fully-parallel] Harness A run executes on the variant the launch's environment names Project whose configuration contradicts the execution mode | -
+[playwright:fully-parallel] Harness A run executes on the variant the launch's environment names Variant named by the caller's environment | -
+[playwright:fully-parallel] Harness A run executes on the variant the launch's environment names Variant named in the environment given to runTests | -
+[playwright:fully-parallel] Harness A run executes the hooks its test files register Hooks at every scope | -
+[playwright:fully-parallel] Harness A tracepoint is recorded only in a run the harness launched Tracepoint recorded outside a launched run | -
+[playwright:fully-parallel] Harness Hooks registered through the harness are the launched runner's own hooks Hooks registered through the harness at every scope | -
+[playwright:fully-parallel] Harness One run cannot affect the result of another Run following a completed run | -
+[playwright:fully-parallel] Harness One run cannot affect the result of another Run following one launched with environment variables | -
+[playwright:fully-parallel] Harness The harness names the test a test function serves Test functions reading their test's name | -
+[playwright:fully-parallel] Harness The harness supplies a native option the running framework governs tests by Runner whose framework takes no native options | -
+[playwright:fully-parallel] Harness The harness supplies a native option the running framework governs tests by Test registered with the supplied native option | -
+[playwright:fully-parallel] Harness The project's configuration governs the run Configuration loading a setup file | -
+[playwright:fully-parallel] Harness The project's configuration governs the run Configuration selecting the run's files | -
+[playwright:fully-parallel] Harness The project's configuration governs the run Configuration setting a run option | -
+[playwright:fully-parallel] Harness The project's configuration governs the run Paths relative to the project | -
+[playwright:fully-parallel] Harness What the harness is given reaches the run Run naming several test files | -
+[playwright:fully-parallel] Harness What the harness is given reaches the run Run with environment variables | -
+[playwright:fully-parallel] Harness runTests returns what the run produced Run containing a failing test | -
+[playwright:fully-parallel] Harness runTests returns what the run produced Run whose tests all pass | -
+[playwright:fully-parallel] Harness runTests returns what the run produced Test files recording tracepoints | -
+[playwright:fully-parallel] Harness runTests throws if the run fails outside its tests Environment naming no variant a runner matching none | -
+[playwright:fully-parallel] Harness runTests throws if the run fails outside its tests Environment naming no variant an execution mode the runner does not offer | -
+[playwright:fully-parallel] Harness runTests throws if the run fails outside its tests Environment naming no variant no execution mode | -
+[playwright:fully-parallel] Harness runTests throws if the run fails outside its tests Environment naming no variant no runner | -
+[playwright:fully-parallel] Harness runTests throws if the run fails outside its tests Project that does not exist | -
+[playwright:fully-parallel] Harness runTests throws if the run fails outside its tests Project without configuration in the form a consumer writes configuration only in another form its runner accepts | -
+[playwright:fully-parallel] Harness runTests throws if the run fails outside its tests Project without configuration in the form a consumer writes no configuration at all | -
+[playwright:fully-parallel] Harness runTests throws if the run fails outside its tests Run with no test files | -
+[playwright:fully-parallel] Harness runTests throws if the run fails outside its tests Runner process killed by a signal | -
+[playwright:fully-parallel] Harness runTests throws if the run fails outside its tests Test file that does not exist | -
+[playwright:fully-parallel] Harness runTests throws if the run fails outside its tests Test file that throws a value with no message as it loads | -
+[playwright:fully-parallel] Harness runTests throws if the run fails outside its tests Test file that throws as it loads at the top level | -
+[playwright:fully-parallel] Harness runTests throws if the run fails outside its tests Test file that throws as it loads in a suite callback as it registers | -
+[playwright:fully-parallel] Harness runTests throws if the run fails outside its tests Tracepoints recorded before the run failed kills its own process with a signal | -
+[playwright:fully-parallel] Harness runTests throws if the run fails outside its tests Tracepoints recorded before the run failed throws as it loads | -
+[playwright:fully-parallel] Mutation Bridge Dry-run coverage is gathered from every process Dry run across several test files | -
+[playwright:fully-parallel] Mutation Bridge Dry-run coverage is gathered from every process Dry run the runner did not conclude | -
+[playwright:fully-parallel] Mutation Bridge Every process in a mutant run shares its mutant and hit count Mutant run across several test files | -
+[playwright:fully-parallel] Mutation Bridge Mutation runs require the runner-variant interface Mutation run registered for one variant | -
+[playwright:fully-parallel] Mutation Bridge Nothing of the bridge is visible outside a bridged run Caller's process after a bridged run | -
+[playwright:fully-parallel] Mutation Bridge Nothing of the bridge is visible outside a bridged run Run outside a mutation run | -
+[playwright:fully-parallel] Runner-Variant Interface Each variant runs the whole suite in isolation Several spec files run on several variants | -
+[playwright:fully-parallel] Runner-Variant Interface Spec files are queued once per variant in a parallel run Several spec files in a parallel run | -
+[playwright:fully-parallel] Runner-Variant Interface The variant list selects which variants run No variant list | -
+[playwright:fully-parallel] Runner-Variant Interface The variant list selects which variants run Variant list naming a runner | -
+[playwright:fully-parallel] Runner-Variant Interface The variant list selects which variants run Variant list naming a runner beside one of its own variants | -
+[playwright:fully-parallel] Runner-Variant Interface The variant list selects which variants run Variant list naming a variant | -
+[playwright:fully-parallel] Runner-Variant Interface The variant list selects which variants run Variant list naming a variant twice | -
+[playwright:fully-parallel] Runner-Variant Interface The variant list selects which variants run Variant list out of the variant matrix's order | -
+[playwright:fully-parallel] Runner-Variant Interface Unknown variant list entries fail the run Variant list with an entry naming nothing a variant list with an entry matching no runner or variant | -
+[playwright:fully-parallel] Runner-Variant Interface Unknown variant list entries fail the run Variant list with an entry naming nothing an empty variant list | -
+[playwright:parallel] Driver A cancelled skip leaves the test's verdict to what its function does next Skip cancelled before the function throws | -
+[playwright:parallel] Driver A collected suite is handed the file it belongs to Suite callback reading its file | -
+[playwright:parallel] Driver A function called through the driver is handed the caller's helpers among the test's native arguments Function called with the caller's helpers | -
+[playwright:parallel] Driver A skip stops the current test as not run Test skipped partway through its function | -
+[playwright:parallel] Driver Argument names are read by the framework's own rule Function asking for native arguments | -
+[playwright:parallel] Driver Argument names are read by the framework's own rule Function asking for native arguments in a form the framework refuses | -
+[playwright:parallel] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function destructuring only the caller's names | -
+[playwright:parallel] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function taking no parameter | -
+[playwright:parallel] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function with an empty destructuring before the per-test context | -
+[playwright:parallel] Driver Driver suites are the framework's own suites Suite at the top level | -
+[playwright:parallel] Driver Driver suites are the framework's own suites Suite nested inside another | -
+[playwright:parallel] Driver Driver tests are the framework's own tests Test using its native arguments | -
+[playwright:parallel] Driver Driver tests are the framework's own tests Test whose function completes | -
+[playwright:parallel] Driver Driver tests are the framework's own tests Test whose function throws | -
+[playwright:parallel] Driver Every hook execution resolves to the test it serves Hooks resolving their test | -
+[playwright:parallel] Driver Fixtures reach only the driver their runner's configuration sets Fixture loaded where no driver is set | -
+[playwright:parallel] Driver Native options govern a test as they govern a native test Test registered with a native option | -
+[playwright:parallel] Driver Placeholder tests are never run Placeholder test beside a running test | -
+[playwright:parallel] Driver Skipped suites are registered but never entered Skipped suite beside a running test | -
+[playwright:parallel] Driver Tests are handed the native arguments their argument names ask for Test asking for native arguments its function does not name | -
+[playwright:parallel] Driver The driver reports the failures held against a test since its function started Expected failure whose checks all pass | -
+[playwright:parallel] Driver The driver reports the failures held against a test since its function started Function whose checks all pass | -
+[playwright:parallel] Driver The driver reports the failures held against a test since its function started Function with a failed soft assertion | -
+[playwright:parallel] Driver The driver reports the failures held against a test since its function started Function with several failed soft assertions | -
+[playwright:parallel] Driver The driver reports the failures held against a test since its function started Soft assertion failing in a before-each hook | -
+[playwright:parallel] Driver The driver reports the failures held against a test since its function started Soft assertion failing on an earlier attempt | -
+[playwright:parallel] Driver The driver reports the skip the framework holds against a test Skip with a reason | -
+[playwright:parallel] Driver The driver reports the skip the framework holds against a test Skip without a reason | -
+[playwright:parallel] Driver The driver reports the skip the framework holds against a test Throw other than a skip | -
+[playwright:parallel] Driver The test-ended hook runs before later after-each hooks in its suite After-each hook in a nested suite | -
+[playwright:parallel] Driver The test-ended hook runs before later after-each hooks in its suite After-each hook registered after the callback | -
+[playwright:parallel] Driver The test-ended hook runs for each test when the framework is done with its function Function that throws | -
+[playwright:parallel] Driver The test-ended hook runs for each test when the framework is done with its function Function the framework cuts short | -
+[playwright:parallel] Driver The test-ended hook runs for each test when the framework is done with its function Placeholder test beside a test-ended hook | -
+[playwright:parallel] Driver The test-ended hook runs for each test when the framework is done with its function Tests in nested suites | -
+[playwright:parallel] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth directly under the top-level suite | -
+[playwright:parallel] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth inside a doubly nested suite | -
+[playwright:parallel] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth inside a nested suite | -
+[playwright:parallel] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth outside any suite | -
+[playwright:parallel] Evidence Every test the runner reports appears in the evidence exactly once Tests sharing a name in different suites | -
+[playwright:parallel] Evidence Every test the runner reports appears in the evidence exactly once Tests spread across several files | -
+[playwright:parallel] Evidence Hooks leave no verdicts of their own Run whose test files register hooks | -
+[playwright:parallel] Evidence Hooks leave no verdicts of their own Suite whose hook fails before its tests | -
+[playwright:parallel] Evidence Skipped tests are reported as skipped Skipped test declared skipped | -
+[playwright:parallel] Evidence Skipped tests are reported as skipped Skipped test that skips itself partway through its function | -
+[playwright:parallel] Evidence Skipped tests are reported as skipped Test that skips itself with a reason | -
+[playwright:parallel] Evidence Verdicts report the state the runner assigned Test whose function completes | -
+[playwright:parallel] Evidence Verdicts report the state the runner assigned Test whose function throws | -
+[playwright:parallel] Evidence Verdicts report the state the runner assigned Test whose function throws a value with no message | -
+[playwright:parallel] Harness A run executes on the variant the launch's environment names Project whose configuration contradicts the execution mode | -
+[playwright:parallel] Harness A run executes on the variant the launch's environment names Variant named by the caller's environment | -
+[playwright:parallel] Harness A run executes on the variant the launch's environment names Variant named in the environment given to runTests | -
+[playwright:parallel] Harness A run executes the hooks its test files register Hooks at every scope | -
+[playwright:parallel] Harness A tracepoint is recorded only in a run the harness launched Tracepoint recorded outside a launched run | -
+[playwright:parallel] Harness Hooks registered through the harness are the launched runner's own hooks Hooks registered through the harness at every scope | -
+[playwright:parallel] Harness One run cannot affect the result of another Run following a completed run | -
+[playwright:parallel] Harness One run cannot affect the result of another Run following one launched with environment variables | -
+[playwright:parallel] Harness The harness names the test a test function serves Test functions reading their test's name | -
+[playwright:parallel] Harness The harness supplies a native option the running framework governs tests by Runner whose framework takes no native options | -
+[playwright:parallel] Harness The harness supplies a native option the running framework governs tests by Test registered with the supplied native option | -
+[playwright:parallel] Harness The project's configuration governs the run Configuration loading a setup file | -
+[playwright:parallel] Harness The project's configuration governs the run Configuration selecting the run's files | -
+[playwright:parallel] Harness The project's configuration governs the run Configuration setting a run option | -
+[playwright:parallel] Harness The project's configuration governs the run Paths relative to the project | -
+[playwright:parallel] Harness What the harness is given reaches the run Run naming several test files | -
+[playwright:parallel] Harness What the harness is given reaches the run Run with environment variables | -
+[playwright:parallel] Harness runTests returns what the run produced Run containing a failing test | -
+[playwright:parallel] Harness runTests returns what the run produced Run whose tests all pass | -
+[playwright:parallel] Harness runTests returns what the run produced Test files recording tracepoints | -
+[playwright:parallel] Harness runTests throws if the run fails outside its tests Environment naming no variant a runner matching none | -
+[playwright:parallel] Harness runTests throws if the run fails outside its tests Environment naming no variant an execution mode the runner does not offer | -
+[playwright:parallel] Harness runTests throws if the run fails outside its tests Environment naming no variant no execution mode | -
+[playwright:parallel] Harness runTests throws if the run fails outside its tests Environment naming no variant no runner | -
+[playwright:parallel] Harness runTests throws if the run fails outside its tests Project that does not exist | -
+[playwright:parallel] Harness runTests throws if the run fails outside its tests Project without configuration in the form a consumer writes configuration only in another form its runner accepts | -
+[playwright:parallel] Harness runTests throws if the run fails outside its tests Project without configuration in the form a consumer writes no configuration at all | -
+[playwright:parallel] Harness runTests throws if the run fails outside its tests Run with no test files | -
+[playwright:parallel] Harness runTests throws if the run fails outside its tests Runner process killed by a signal | -
+[playwright:parallel] Harness runTests throws if the run fails outside its tests Test file that does not exist | -
+[playwright:parallel] Harness runTests throws if the run fails outside its tests Test file that throws a value with no message as it loads | -
+[playwright:parallel] Harness runTests throws if the run fails outside its tests Test file that throws as it loads at the top level | -
+[playwright:parallel] Harness runTests throws if the run fails outside its tests Test file that throws as it loads in a suite callback as it registers | -
+[playwright:parallel] Harness runTests throws if the run fails outside its tests Tracepoints recorded before the run failed kills its own process with a signal | -
+[playwright:parallel] Harness runTests throws if the run fails outside its tests Tracepoints recorded before the run failed throws as it loads | -
+[playwright:parallel] Mutation Bridge Dry-run coverage is gathered from every process Dry run across several test files | -
+[playwright:parallel] Mutation Bridge Dry-run coverage is gathered from every process Dry run the runner did not conclude | -
+[playwright:parallel] Mutation Bridge Every process in a mutant run shares its mutant and hit count Mutant run across several test files | -
+[playwright:parallel] Mutation Bridge Mutation runs require the runner-variant interface Mutation run registered for one variant | -
+[playwright:parallel] Mutation Bridge Nothing of the bridge is visible outside a bridged run Caller's process after a bridged run | -
+[playwright:parallel] Mutation Bridge Nothing of the bridge is visible outside a bridged run Run outside a mutation run | -
+[playwright:parallel] Runner-Variant Interface Each variant runs the whole suite in isolation Several spec files run on several variants | -
+[playwright:parallel] Runner-Variant Interface Spec files are queued once per variant in a parallel run Several spec files in a parallel run | -
+[playwright:parallel] Runner-Variant Interface The variant list selects which variants run No variant list | -
+[playwright:parallel] Runner-Variant Interface The variant list selects which variants run Variant list naming a runner | -
+[playwright:parallel] Runner-Variant Interface The variant list selects which variants run Variant list naming a runner beside one of its own variants | -
+[playwright:parallel] Runner-Variant Interface The variant list selects which variants run Variant list naming a variant | -
+[playwright:parallel] Runner-Variant Interface The variant list selects which variants run Variant list naming a variant twice | -
+[playwright:parallel] Runner-Variant Interface The variant list selects which variants run Variant list out of the variant matrix's order | -
+[playwright:parallel] Runner-Variant Interface Unknown variant list entries fail the run Variant list with an entry naming nothing a variant list with an entry matching no runner or variant | -
+[playwright:parallel] Runner-Variant Interface Unknown variant list entries fail the run Variant list with an entry naming nothing an empty variant list | -
+[playwright:serial] Driver A cancelled skip leaves the test's verdict to what its function does next Skip cancelled before the function throws | -
+[playwright:serial] Driver A collected suite is handed the file it belongs to Suite callback reading its file | killer
+[playwright:serial] Driver A function called through the driver is handed the caller's helpers among the test's native arguments Function called with the caller's helpers | killer
+[playwright:serial] Driver A skip stops the current test as not run Test skipped partway through its function | -
+[playwright:serial] Driver Argument names are read by the framework's own rule Function asking for native arguments | killer
+[playwright:serial] Driver Argument names are read by the framework's own rule Function asking for native arguments in a form the framework refuses | killer
+[playwright:serial] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function destructuring only the caller's names | killer
+[playwright:serial] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function taking no parameter | killer
+[playwright:serial] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function with an empty destructuring before the per-test context | killer
+[playwright:serial] Driver Driver suites are the framework's own suites Suite at the top level | killer
+[playwright:serial] Driver Driver suites are the framework's own suites Suite nested inside another | -
+[playwright:serial] Driver Driver tests are the framework's own tests Test using its native arguments | -
+[playwright:serial] Driver Driver tests are the framework's own tests Test whose function completes | -
+[playwright:serial] Driver Driver tests are the framework's own tests Test whose function throws | -
+[playwright:serial] Driver Every hook execution resolves to the test it serves Hooks resolving their test | -
+[playwright:serial] Driver Fixtures reach only the driver their runner's configuration sets Fixture loaded where no driver is set | killer
+[playwright:serial] Driver Native options govern a test as they govern a native test Test registered with a native option | -
+[playwright:serial] Driver Placeholder tests are never run Placeholder test beside a running test | killer
+[playwright:serial] Driver Skipped suites are registered but never entered Skipped suite beside a running test | killer
+[playwright:serial] Driver Tests are handed the native arguments their argument names ask for Test asking for native arguments its function does not name | killer
+[playwright:serial] Driver The driver reports the failures held against a test since its function started Expected failure whose checks all pass | -
+[playwright:serial] Driver The driver reports the failures held against a test since its function started Function whose checks all pass | -
+[playwright:serial] Driver The driver reports the failures held against a test since its function started Function with a failed soft assertion | -
+[playwright:serial] Driver The driver reports the failures held against a test since its function started Function with several failed soft assertions | -
+[playwright:serial] Driver The driver reports the failures held against a test since its function started Soft assertion failing in a before-each hook | -
+[playwright:serial] Driver The driver reports the failures held against a test since its function started Soft assertion failing on an earlier attempt | -
+[playwright:serial] Driver The driver reports the skip the framework holds against a test Skip with a reason | -
+[playwright:serial] Driver The driver reports the skip the framework holds against a test Skip without a reason | -
+[playwright:serial] Driver The driver reports the skip the framework holds against a test Throw other than a skip | -
+[playwright:serial] Driver The test-ended hook runs before later after-each hooks in its suite After-each hook in a nested suite | -
+[playwright:serial] Driver The test-ended hook runs before later after-each hooks in its suite After-each hook registered after the callback | -
+[playwright:serial] Driver The test-ended hook runs for each test when the framework is done with its function Function that throws | killer
+[playwright:serial] Driver The test-ended hook runs for each test when the framework is done with its function Function the framework cuts short | -
+[playwright:serial] Driver The test-ended hook runs for each test when the framework is done with its function Placeholder test beside a test-ended hook | -
+[playwright:serial] Driver The test-ended hook runs for each test when the framework is done with its function Tests in nested suites | -
+[playwright:serial] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth directly under the top-level suite | -
+[playwright:serial] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth inside a doubly nested suite | -
+[playwright:serial] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth inside a nested suite | -
+[playwright:serial] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth outside any suite | -
+[playwright:serial] Evidence Every test the runner reports appears in the evidence exactly once Tests sharing a name in different suites | -
+[playwright:serial] Evidence Every test the runner reports appears in the evidence exactly once Tests spread across several files | -
+[playwright:serial] Evidence Hooks leave no verdicts of their own Run whose test files register hooks | -
+[playwright:serial] Evidence Hooks leave no verdicts of their own Suite whose hook fails before its tests | -
+[playwright:serial] Evidence Skipped tests are reported as skipped Skipped test declared skipped | -
+[playwright:serial] Evidence Skipped tests are reported as skipped Skipped test that skips itself partway through its function | -
+[playwright:serial] Evidence Skipped tests are reported as skipped Test that skips itself with a reason | -
+[playwright:serial] Evidence Verdicts report the state the runner assigned Test whose function completes | -
+[playwright:serial] Evidence Verdicts report the state the runner assigned Test whose function throws | -
+[playwright:serial] Evidence Verdicts report the state the runner assigned Test whose function throws a value with no message | -
+[playwright:serial] Harness A run executes on the variant the launch's environment names Project whose configuration contradicts the execution mode | -
+[playwright:serial] Harness A run executes on the variant the launch's environment names Variant named by the caller's environment | -
+[playwright:serial] Harness A run executes on the variant the launch's environment names Variant named in the environment given to runTests | -
+[playwright:serial] Harness A run executes the hooks its test files register Hooks at every scope | -
+[playwright:serial] Harness A tracepoint is recorded only in a run the harness launched Tracepoint recorded outside a launched run | -
+[playwright:serial] Harness Hooks registered through the harness are the launched runner's own hooks Hooks registered through the harness at every scope | -
+[playwright:serial] Harness One run cannot affect the result of another Run following a completed run | -
+[playwright:serial] Harness One run cannot affect the result of another Run following one launched with environment variables | -
+[playwright:serial] Harness The harness names the test a test function serves Test functions reading their test's name | -
+[playwright:serial] Harness The harness supplies a native option the running framework governs tests by Runner whose framework takes no native options | -
+[playwright:serial] Harness The harness supplies a native option the running framework governs tests by Test registered with the supplied native option | -
+[playwright:serial] Harness The project's configuration governs the run Configuration loading a setup file | -
+[playwright:serial] Harness The project's configuration governs the run Configuration selecting the run's files | -
+[playwright:serial] Harness The project's configuration governs the run Configuration setting a run option | -
+[playwright:serial] Harness The project's configuration governs the run Paths relative to the project | -
+[playwright:serial] Harness What the harness is given reaches the run Run naming several test files | -
+[playwright:serial] Harness What the harness is given reaches the run Run with environment variables | -
+[playwright:serial] Harness runTests returns what the run produced Run containing a failing test | -
+[playwright:serial] Harness runTests returns what the run produced Run whose tests all pass | -
+[playwright:serial] Harness runTests returns what the run produced Test files recording tracepoints | -
+[playwright:serial] Harness runTests throws if the run fails outside its tests Environment naming no variant a runner matching none | -
+[playwright:serial] Harness runTests throws if the run fails outside its tests Environment naming no variant an execution mode the runner does not offer | -
+[playwright:serial] Harness runTests throws if the run fails outside its tests Environment naming no variant no execution mode | -
+[playwright:serial] Harness runTests throws if the run fails outside its tests Environment naming no variant no runner | -
+[playwright:serial] Harness runTests throws if the run fails outside its tests Project that does not exist | -
+[playwright:serial] Harness runTests throws if the run fails outside its tests Project without configuration in the form a consumer writes configuration only in another form its runner accepts | -
+[playwright:serial] Harness runTests throws if the run fails outside its tests Project without configuration in the form a consumer writes no configuration at all | -
+[playwright:serial] Harness runTests throws if the run fails outside its tests Run with no test files | killer
+[playwright:serial] Harness runTests throws if the run fails outside its tests Runner process killed by a signal | -
+[playwright:serial] Harness runTests throws if the run fails outside its tests Test file that does not exist | -
+[playwright:serial] Harness runTests throws if the run fails outside its tests Test file that throws a value with no message as it loads | -
+[playwright:serial] Harness runTests throws if the run fails outside its tests Test file that throws as it loads at the top level | -
+[playwright:serial] Harness runTests throws if the run fails outside its tests Test file that throws as it loads in a suite callback as it registers | -
+[playwright:serial] Harness runTests throws if the run fails outside its tests Tracepoints recorded before the run failed kills its own process with a signal | -
+[playwright:serial] Harness runTests throws if the run fails outside its tests Tracepoints recorded before the run failed throws as it loads | -
+[playwright:serial] Mutation Bridge Dry-run coverage is gathered from every process Dry run across several test files | -
+[playwright:serial] Mutation Bridge Dry-run coverage is gathered from every process Dry run the runner did not conclude | -
+[playwright:serial] Mutation Bridge Every process in a mutant run shares its mutant and hit count Mutant run across several test files | -
+[playwright:serial] Mutation Bridge Mutation runs require the runner-variant interface Mutation run registered for one variant | -
+[playwright:serial] Mutation Bridge Nothing of the bridge is visible outside a bridged run Caller's process after a bridged run | -
+[playwright:serial] Mutation Bridge Nothing of the bridge is visible outside a bridged run Run outside a mutation run | -
+[playwright:serial] Runner-Variant Interface Each variant runs the whole suite in isolation Several spec files run on several variants | -
+[playwright:serial] Runner-Variant Interface Spec files are queued once per variant in a parallel run Several spec files in a parallel run | -
+[playwright:serial] Runner-Variant Interface The variant list selects which variants run No variant list | -
+[playwright:serial] Runner-Variant Interface The variant list selects which variants run Variant list naming a runner | -
+[playwright:serial] Runner-Variant Interface The variant list selects which variants run Variant list naming a runner beside one of its own variants | -
+[playwright:serial] Runner-Variant Interface The variant list selects which variants run Variant list naming a variant | -
+[playwright:serial] Runner-Variant Interface The variant list selects which variants run Variant list naming a variant twice | -
+[playwright:serial] Runner-Variant Interface The variant list selects which variants run Variant list out of the variant matrix's order | -
+[playwright:serial] Runner-Variant Interface Unknown variant list entries fail the run Variant list with an entry naming nothing a variant list with an entry matching no runner or variant | -
+[playwright:serial] Runner-Variant Interface Unknown variant list entries fail the run Variant list with an entry naming nothing an empty variant list | -
+[vitest:concurrent] Driver A cancelled skip leaves the test's verdict to what its function does next Skip cancelled before the function throws | killer
+[vitest:concurrent] Driver A collected suite is handed the file it belongs to Suite callback reading its file | -
+[vitest:concurrent] Driver A function called through the driver is handed the caller's helpers among the test's native arguments Function called with the caller's helpers | -
+[vitest:concurrent] Driver A skip stops the current test as not run Test skipped partway through its function | -
+[vitest:concurrent] Driver Argument names are read by the framework's own rule Function asking for native arguments | -
+[vitest:concurrent] Driver Argument names are read by the framework's own rule Function asking for native arguments in a form the framework refuses | -
+[vitest:concurrent] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function destructuring only the caller's names | -
+[vitest:concurrent] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function taking no parameter | -
+[vitest:concurrent] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function with an empty destructuring before the per-test context | -
+[vitest:concurrent] Driver Driver suites are the framework's own suites Suite at the top level | -
+[vitest:concurrent] Driver Driver suites are the framework's own suites Suite nested inside another | -
+[vitest:concurrent] Driver Driver tests are the framework's own tests Test using its native arguments | -
+[vitest:concurrent] Driver Driver tests are the framework's own tests Test whose function completes | -
+[vitest:concurrent] Driver Driver tests are the framework's own tests Test whose function throws | -
+[vitest:concurrent] Driver Every hook execution resolves to the test it serves Hooks resolving their test | -
+[vitest:concurrent] Driver Fixtures reach only the driver their runner's configuration sets Fixture loaded where no driver is set | -
+[vitest:concurrent] Driver Native options govern a test as they govern a native test Test registered with a native option | -
+[vitest:concurrent] Driver Placeholder tests are never run Placeholder test beside a running test | -
+[vitest:concurrent] Driver Skipped suites are registered but never entered Skipped suite beside a running test | -
+[vitest:concurrent] Driver Tests are handed the native arguments their argument names ask for Test asking for native arguments its function does not name | -
+[vitest:concurrent] Driver The driver reports the failures held against a test since its function started Expected failure whose checks all pass | -
+[vitest:concurrent] Driver The driver reports the failures held against a test since its function started Function whose checks all pass | killer
+[vitest:concurrent] Driver The driver reports the failures held against a test since its function started Function with a failed soft assertion | killer
+[vitest:concurrent] Driver The driver reports the failures held against a test since its function started Function with several failed soft assertions | -
+[vitest:concurrent] Driver The driver reports the failures held against a test since its function started Soft assertion failing in a before-each hook | -
+[vitest:concurrent] Driver The driver reports the failures held against a test since its function started Soft assertion failing on an earlier attempt | killer
+[vitest:concurrent] Driver The driver reports the skip the framework holds against a test Skip with a reason | killer
+[vitest:concurrent] Driver The driver reports the skip the framework holds against a test Skip without a reason | -
+[vitest:concurrent] Driver The driver reports the skip the framework holds against a test Throw other than a skip | killer
+[vitest:concurrent] Driver The test-ended hook runs before later after-each hooks in its suite After-each hook in a nested suite | -
+[vitest:concurrent] Driver The test-ended hook runs before later after-each hooks in its suite After-each hook registered after the callback | -
+[vitest:concurrent] Driver The test-ended hook runs for each test when the framework is done with its function Function that throws | -
+[vitest:concurrent] Driver The test-ended hook runs for each test when the framework is done with its function Function the framework cuts short | -
+[vitest:concurrent] Driver The test-ended hook runs for each test when the framework is done with its function Placeholder test beside a test-ended hook | -
+[vitest:concurrent] Driver The test-ended hook runs for each test when the framework is done with its function Tests in nested suites | -
+[vitest:concurrent] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth directly under the top-level suite | -
+[vitest:concurrent] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth inside a doubly nested suite | -
+[vitest:concurrent] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth inside a nested suite | -
+[vitest:concurrent] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth outside any suite | -
+[vitest:concurrent] Evidence Every test the runner reports appears in the evidence exactly once Tests sharing a name in different suites | -
+[vitest:concurrent] Evidence Every test the runner reports appears in the evidence exactly once Tests spread across several files | -
+[vitest:concurrent] Evidence Hooks leave no verdicts of their own Run whose test files register hooks | -
+[vitest:concurrent] Evidence Hooks leave no verdicts of their own Suite whose hook fails before its tests | -
+[vitest:concurrent] Evidence Skipped tests are reported as skipped Skipped test declared skipped | -
+[vitest:concurrent] Evidence Skipped tests are reported as skipped Skipped test that skips itself partway through its function | -
+[vitest:concurrent] Evidence Skipped tests are reported as skipped Test that skips itself with a reason | killer
+[vitest:concurrent] Evidence Verdicts report the state the runner assigned Test whose function completes | -
+[vitest:concurrent] Evidence Verdicts report the state the runner assigned Test whose function throws | -
+[vitest:concurrent] Evidence Verdicts report the state the runner assigned Test whose function throws a value with no message | -
+[vitest:concurrent] Harness A run executes on the variant the launch's environment names Project whose configuration contradicts the execution mode | -
+[vitest:concurrent] Harness A run executes on the variant the launch's environment names Variant named by the caller's environment | -
+[vitest:concurrent] Harness A run executes on the variant the launch's environment names Variant named in the environment given to runTests | -
+[vitest:concurrent] Harness A run executes the hooks its test files register Hooks at every scope | -
+[vitest:concurrent] Harness A tracepoint is recorded only in a run the harness launched Tracepoint recorded outside a launched run | -
+[vitest:concurrent] Harness Hooks registered through the harness are the launched runner's own hooks Hooks registered through the harness at every scope | -
+[vitest:concurrent] Harness One run cannot affect the result of another Run following a completed run | -
+[vitest:concurrent] Harness One run cannot affect the result of another Run following one launched with environment variables | -
+[vitest:concurrent] Harness The harness names the test a test function serves Test functions reading their test's name | -
+[vitest:concurrent] Harness The harness supplies a native option the running framework governs tests by Runner whose framework takes no native options | -
+[vitest:concurrent] Harness The harness supplies a native option the running framework governs tests by Test registered with the supplied native option | -
+[vitest:concurrent] Harness The project's configuration governs the run Configuration loading a setup file | -
+[vitest:concurrent] Harness The project's configuration governs the run Configuration selecting the run's files | -
+[vitest:concurrent] Harness The project's configuration governs the run Configuration setting a run option | -
+[vitest:concurrent] Harness The project's configuration governs the run Paths relative to the project | -
+[vitest:concurrent] Harness What the harness is given reaches the run Run naming several test files | -
+[vitest:concurrent] Harness What the harness is given reaches the run Run with environment variables | -
+[vitest:concurrent] Harness runTests returns what the run produced Run containing a failing test | -
+[vitest:concurrent] Harness runTests returns what the run produced Run whose tests all pass | -
+[vitest:concurrent] Harness runTests returns what the run produced Test files recording tracepoints | -
+[vitest:concurrent] Harness runTests throws if the run fails outside its tests Environment naming no variant a runner matching none | -
+[vitest:concurrent] Harness runTests throws if the run fails outside its tests Environment naming no variant an execution mode the runner does not offer | -
+[vitest:concurrent] Harness runTests throws if the run fails outside its tests Environment naming no variant no execution mode | -
+[vitest:concurrent] Harness runTests throws if the run fails outside its tests Environment naming no variant no runner | -
+[vitest:concurrent] Harness runTests throws if the run fails outside its tests Project that does not exist | -
+[vitest:concurrent] Harness runTests throws if the run fails outside its tests Project without configuration in the form a consumer writes configuration only in another form its runner accepts | -
+[vitest:concurrent] Harness runTests throws if the run fails outside its tests Project without configuration in the form a consumer writes no configuration at all | -
+[vitest:concurrent] Harness runTests throws if the run fails outside its tests Run with no test files | -
+[vitest:concurrent] Harness runTests throws if the run fails outside its tests Runner process killed by a signal | -
+[vitest:concurrent] Harness runTests throws if the run fails outside its tests Test file that does not exist | -
+[vitest:concurrent] Harness runTests throws if the run fails outside its tests Test file that throws a value with no message as it loads | -
+[vitest:concurrent] Harness runTests throws if the run fails outside its tests Test file that throws as it loads at the top level | -
+[vitest:concurrent] Harness runTests throws if the run fails outside its tests Test file that throws as it loads in a suite callback as it registers | -
+[vitest:concurrent] Harness runTests throws if the run fails outside its tests Tracepoints recorded before the run failed kills its own process with a signal | -
+[vitest:concurrent] Harness runTests throws if the run fails outside its tests Tracepoints recorded before the run failed throws as it loads | -
+[vitest:concurrent] Mutation Bridge Dry-run coverage is gathered from every process Dry run across several test files | -
+[vitest:concurrent] Mutation Bridge Dry-run coverage is gathered from every process Dry run the runner did not conclude | -
+[vitest:concurrent] Mutation Bridge Every process in a mutant run shares its mutant and hit count Mutant run across several test files | -
+[vitest:concurrent] Mutation Bridge Mutation runs require the runner-variant interface Mutation run registered for one variant | -
+[vitest:concurrent] Mutation Bridge Nothing of the bridge is visible outside a bridged run Caller's process after a bridged run | -
+[vitest:concurrent] Mutation Bridge Nothing of the bridge is visible outside a bridged run Run outside a mutation run | -
+[vitest:concurrent] Runner-Variant Interface Each variant runs the whole suite in isolation Several spec files run on several variants | -
+[vitest:concurrent] Runner-Variant Interface Spec files are queued once per variant in a parallel run Several spec files in a parallel run | -
+[vitest:concurrent] Runner-Variant Interface The variant list selects which variants run No variant list | -
+[vitest:concurrent] Runner-Variant Interface The variant list selects which variants run Variant list naming a runner | -
+[vitest:concurrent] Runner-Variant Interface The variant list selects which variants run Variant list naming a runner beside one of its own variants | -
+[vitest:concurrent] Runner-Variant Interface The variant list selects which variants run Variant list naming a variant | -
+[vitest:concurrent] Runner-Variant Interface The variant list selects which variants run Variant list naming a variant twice | -
+[vitest:concurrent] Runner-Variant Interface The variant list selects which variants run Variant list out of the variant matrix's order | -
+[vitest:concurrent] Runner-Variant Interface Unknown variant list entries fail the run Variant list with an entry naming nothing a variant list with an entry matching no runner or variant | -
+[vitest:concurrent] Runner-Variant Interface Unknown variant list entries fail the run Variant list with an entry naming nothing an empty variant list | -
+[vitest:non-isolated] Driver A cancelled skip leaves the test's verdict to what its function does next Skip cancelled before the function throws | -
+[vitest:non-isolated] Driver A collected suite is handed the file it belongs to Suite callback reading its file | -
+[vitest:non-isolated] Driver A function called through the driver is handed the caller's helpers among the test's native arguments Function called with the caller's helpers | -
+[vitest:non-isolated] Driver A skip stops the current test as not run Test skipped partway through its function | -
+[vitest:non-isolated] Driver Argument names are read by the framework's own rule Function asking for native arguments | -
+[vitest:non-isolated] Driver Argument names are read by the framework's own rule Function asking for native arguments in a form the framework refuses | -
+[vitest:non-isolated] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function destructuring only the caller's names | -
+[vitest:non-isolated] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function taking no parameter | -
+[vitest:non-isolated] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function with an empty destructuring before the per-test context | -
+[vitest:non-isolated] Driver Driver suites are the framework's own suites Suite at the top level | -
+[vitest:non-isolated] Driver Driver suites are the framework's own suites Suite nested inside another | -
+[vitest:non-isolated] Driver Driver tests are the framework's own tests Test using its native arguments | -
+[vitest:non-isolated] Driver Driver tests are the framework's own tests Test whose function completes | -
+[vitest:non-isolated] Driver Driver tests are the framework's own tests Test whose function throws | -
+[vitest:non-isolated] Driver Every hook execution resolves to the test it serves Hooks resolving their test | -
+[vitest:non-isolated] Driver Fixtures reach only the driver their runner's configuration sets Fixture loaded where no driver is set | -
+[vitest:non-isolated] Driver Native options govern a test as they govern a native test Test registered with a native option | -
+[vitest:non-isolated] Driver Placeholder tests are never run Placeholder test beside a running test | -
+[vitest:non-isolated] Driver Skipped suites are registered but never entered Skipped suite beside a running test | -
+[vitest:non-isolated] Driver Tests are handed the native arguments their argument names ask for Test asking for native arguments its function does not name | -
+[vitest:non-isolated] Driver The driver reports the failures held against a test since its function started Expected failure whose checks all pass | -
+[vitest:non-isolated] Driver The driver reports the failures held against a test since its function started Function whose checks all pass | -
+[vitest:non-isolated] Driver The driver reports the failures held against a test since its function started Function with a failed soft assertion | -
+[vitest:non-isolated] Driver The driver reports the failures held against a test since its function started Function with several failed soft assertions | -
+[vitest:non-isolated] Driver The driver reports the failures held against a test since its function started Soft assertion failing in a before-each hook | -
+[vitest:non-isolated] Driver The driver reports the failures held against a test since its function started Soft assertion failing on an earlier attempt | -
+[vitest:non-isolated] Driver The driver reports the skip the framework holds against a test Skip with a reason | -
+[vitest:non-isolated] Driver The driver reports the skip the framework holds against a test Skip without a reason | -
+[vitest:non-isolated] Driver The driver reports the skip the framework holds against a test Throw other than a skip | -
+[vitest:non-isolated] Driver The test-ended hook runs before later after-each hooks in its suite After-each hook in a nested suite | -
+[vitest:non-isolated] Driver The test-ended hook runs before later after-each hooks in its suite After-each hook registered after the callback | -
+[vitest:non-isolated] Driver The test-ended hook runs for each test when the framework is done with its function Function that throws | -
+[vitest:non-isolated] Driver The test-ended hook runs for each test when the framework is done with its function Function the framework cuts short | -
+[vitest:non-isolated] Driver The test-ended hook runs for each test when the framework is done with its function Placeholder test beside a test-ended hook | -
+[vitest:non-isolated] Driver The test-ended hook runs for each test when the framework is done with its function Tests in nested suites | -
+[vitest:non-isolated] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth directly under the top-level suite | -
+[vitest:non-isolated] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth inside a doubly nested suite | -
+[vitest:non-isolated] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth inside a nested suite | -
+[vitest:non-isolated] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth outside any suite | -
+[vitest:non-isolated] Evidence Every test the runner reports appears in the evidence exactly once Tests sharing a name in different suites | -
+[vitest:non-isolated] Evidence Every test the runner reports appears in the evidence exactly once Tests spread across several files | -
+[vitest:non-isolated] Evidence Hooks leave no verdicts of their own Run whose test files register hooks | -
+[vitest:non-isolated] Evidence Hooks leave no verdicts of their own Suite whose hook fails before its tests | -
+[vitest:non-isolated] Evidence Skipped tests are reported as skipped Skipped test declared skipped | -
+[vitest:non-isolated] Evidence Skipped tests are reported as skipped Skipped test that skips itself partway through its function | -
+[vitest:non-isolated] Evidence Skipped tests are reported as skipped Test that skips itself with a reason | -
+[vitest:non-isolated] Evidence Verdicts report the state the runner assigned Test whose function completes | -
+[vitest:non-isolated] Evidence Verdicts report the state the runner assigned Test whose function throws | -
+[vitest:non-isolated] Evidence Verdicts report the state the runner assigned Test whose function throws a value with no message | -
+[vitest:non-isolated] Harness A run executes on the variant the launch's environment names Project whose configuration contradicts the execution mode | -
+[vitest:non-isolated] Harness A run executes on the variant the launch's environment names Variant named by the caller's environment | -
+[vitest:non-isolated] Harness A run executes on the variant the launch's environment names Variant named in the environment given to runTests | -
+[vitest:non-isolated] Harness A run executes the hooks its test files register Hooks at every scope | -
+[vitest:non-isolated] Harness A tracepoint is recorded only in a run the harness launched Tracepoint recorded outside a launched run | -
+[vitest:non-isolated] Harness Hooks registered through the harness are the launched runner's own hooks Hooks registered through the harness at every scope | -
+[vitest:non-isolated] Harness One run cannot affect the result of another Run following a completed run | -
+[vitest:non-isolated] Harness One run cannot affect the result of another Run following one launched with environment variables | -
+[vitest:non-isolated] Harness The harness names the test a test function serves Test functions reading their test's name | -
+[vitest:non-isolated] Harness The harness supplies a native option the running framework governs tests by Runner whose framework takes no native options | -
+[vitest:non-isolated] Harness The harness supplies a native option the running framework governs tests by Test registered with the supplied native option | -
+[vitest:non-isolated] Harness The project's configuration governs the run Configuration loading a setup file | -
+[vitest:non-isolated] Harness The project's configuration governs the run Configuration selecting the run's files | -
+[vitest:non-isolated] Harness The project's configuration governs the run Configuration setting a run option | -
+[vitest:non-isolated] Harness The project's configuration governs the run Paths relative to the project | -
+[vitest:non-isolated] Harness What the harness is given reaches the run Run naming several test files | -
+[vitest:non-isolated] Harness What the harness is given reaches the run Run with environment variables | -
+[vitest:non-isolated] Harness runTests returns what the run produced Run containing a failing test | -
+[vitest:non-isolated] Harness runTests returns what the run produced Run whose tests all pass | -
+[vitest:non-isolated] Harness runTests returns what the run produced Test files recording tracepoints | -
+[vitest:non-isolated] Harness runTests throws if the run fails outside its tests Environment naming no variant a runner matching none | -
+[vitest:non-isolated] Harness runTests throws if the run fails outside its tests Environment naming no variant an execution mode the runner does not offer | -
+[vitest:non-isolated] Harness runTests throws if the run fails outside its tests Environment naming no variant no execution mode | -
+[vitest:non-isolated] Harness runTests throws if the run fails outside its tests Environment naming no variant no runner | -
+[vitest:non-isolated] Harness runTests throws if the run fails outside its tests Project that does not exist | -
+[vitest:non-isolated] Harness runTests throws if the run fails outside its tests Project without configuration in the form a consumer writes configuration only in another form its runner accepts | -
+[vitest:non-isolated] Harness runTests throws if the run fails outside its tests Project without configuration in the form a consumer writes no configuration at all | -
+[vitest:non-isolated] Harness runTests throws if the run fails outside its tests Run with no test files | -
+[vitest:non-isolated] Harness runTests throws if the run fails outside its tests Runner process killed by a signal | -
+[vitest:non-isolated] Harness runTests throws if the run fails outside its tests Test file that does not exist | -
+[vitest:non-isolated] Harness runTests throws if the run fails outside its tests Test file that throws a value with no message as it loads | -
+[vitest:non-isolated] Harness runTests throws if the run fails outside its tests Test file that throws as it loads at the top level | -
+[vitest:non-isolated] Harness runTests throws if the run fails outside its tests Test file that throws as it loads in a suite callback as it registers | -
+[vitest:non-isolated] Harness runTests throws if the run fails outside its tests Tracepoints recorded before the run failed kills its own process with a signal | -
+[vitest:non-isolated] Harness runTests throws if the run fails outside its tests Tracepoints recorded before the run failed throws as it loads | -
+[vitest:non-isolated] Mutation Bridge Dry-run coverage is gathered from every process Dry run across several test files | -
+[vitest:non-isolated] Mutation Bridge Dry-run coverage is gathered from every process Dry run the runner did not conclude | -
+[vitest:non-isolated] Mutation Bridge Every process in a mutant run shares its mutant and hit count Mutant run across several test files | -
+[vitest:non-isolated] Mutation Bridge Mutation runs require the runner-variant interface Mutation run registered for one variant | -
+[vitest:non-isolated] Mutation Bridge Nothing of the bridge is visible outside a bridged run Caller's process after a bridged run | -
+[vitest:non-isolated] Mutation Bridge Nothing of the bridge is visible outside a bridged run Run outside a mutation run | -
+[vitest:non-isolated] Runner-Variant Interface Each variant runs the whole suite in isolation Several spec files run on several variants | -
+[vitest:non-isolated] Runner-Variant Interface Spec files are queued once per variant in a parallel run Several spec files in a parallel run | -
+[vitest:non-isolated] Runner-Variant Interface The variant list selects which variants run No variant list | -
+[vitest:non-isolated] Runner-Variant Interface The variant list selects which variants run Variant list naming a runner | -
+[vitest:non-isolated] Runner-Variant Interface The variant list selects which variants run Variant list naming a runner beside one of its own variants | -
+[vitest:non-isolated] Runner-Variant Interface The variant list selects which variants run Variant list naming a variant | -
+[vitest:non-isolated] Runner-Variant Interface The variant list selects which variants run Variant list naming a variant twice | -
+[vitest:non-isolated] Runner-Variant Interface The variant list selects which variants run Variant list out of the variant matrix's order | -
+[vitest:non-isolated] Runner-Variant Interface Unknown variant list entries fail the run Variant list with an entry naming nothing a variant list with an entry matching no runner or variant | -
+[vitest:non-isolated] Runner-Variant Interface Unknown variant list entries fail the run Variant list with an entry naming nothing an empty variant list | -
+[vitest:parallel] Driver A cancelled skip leaves the test's verdict to what its function does next Skip cancelled before the function throws | -
+[vitest:parallel] Driver A collected suite is handed the file it belongs to Suite callback reading its file | -
+[vitest:parallel] Driver A function called through the driver is handed the caller's helpers among the test's native arguments Function called with the caller's helpers | -
+[vitest:parallel] Driver A skip stops the current test as not run Test skipped partway through its function | -
+[vitest:parallel] Driver Argument names are read by the framework's own rule Function asking for native arguments | -
+[vitest:parallel] Driver Argument names are read by the framework's own rule Function asking for native arguments in a form the framework refuses | -
+[vitest:parallel] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function destructuring only the caller's names | -
+[vitest:parallel] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function taking no parameter | -
+[vitest:parallel] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function with an empty destructuring before the per-test context | -
+[vitest:parallel] Driver Driver suites are the framework's own suites Suite at the top level | -
+[vitest:parallel] Driver Driver suites are the framework's own suites Suite nested inside another | -
+[vitest:parallel] Driver Driver tests are the framework's own tests Test using its native arguments | -
+[vitest:parallel] Driver Driver tests are the framework's own tests Test whose function completes | -
+[vitest:parallel] Driver Driver tests are the framework's own tests Test whose function throws | -
+[vitest:parallel] Driver Every hook execution resolves to the test it serves Hooks resolving their test | -
+[vitest:parallel] Driver Fixtures reach only the driver their runner's configuration sets Fixture loaded where no driver is set | -
+[vitest:parallel] Driver Native options govern a test as they govern a native test Test registered with a native option | -
+[vitest:parallel] Driver Placeholder tests are never run Placeholder test beside a running test | -
+[vitest:parallel] Driver Skipped suites are registered but never entered Skipped suite beside a running test | -
+[vitest:parallel] Driver Tests are handed the native arguments their argument names ask for Test asking for native arguments its function does not name | -
+[vitest:parallel] Driver The driver reports the failures held against a test since its function started Expected failure whose checks all pass | -
+[vitest:parallel] Driver The driver reports the failures held against a test since its function started Function whose checks all pass | -
+[vitest:parallel] Driver The driver reports the failures held against a test since its function started Function with a failed soft assertion | -
+[vitest:parallel] Driver The driver reports the failures held against a test since its function started Function with several failed soft assertions | -
+[vitest:parallel] Driver The driver reports the failures held against a test since its function started Soft assertion failing in a before-each hook | -
+[vitest:parallel] Driver The driver reports the failures held against a test since its function started Soft assertion failing on an earlier attempt | -
+[vitest:parallel] Driver The driver reports the skip the framework holds against a test Skip with a reason | -
+[vitest:parallel] Driver The driver reports the skip the framework holds against a test Skip without a reason | -
+[vitest:parallel] Driver The driver reports the skip the framework holds against a test Throw other than a skip | -
+[vitest:parallel] Driver The test-ended hook runs before later after-each hooks in its suite After-each hook in a nested suite | -
+[vitest:parallel] Driver The test-ended hook runs before later after-each hooks in its suite After-each hook registered after the callback | -
+[vitest:parallel] Driver The test-ended hook runs for each test when the framework is done with its function Function that throws | -
+[vitest:parallel] Driver The test-ended hook runs for each test when the framework is done with its function Function the framework cuts short | -
+[vitest:parallel] Driver The test-ended hook runs for each test when the framework is done with its function Placeholder test beside a test-ended hook | -
+[vitest:parallel] Driver The test-ended hook runs for each test when the framework is done with its function Tests in nested suites | -
+[vitest:parallel] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth directly under the top-level suite | -
+[vitest:parallel] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth inside a doubly nested suite | -
+[vitest:parallel] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth inside a nested suite | -
+[vitest:parallel] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth outside any suite | -
+[vitest:parallel] Evidence Every test the runner reports appears in the evidence exactly once Tests sharing a name in different suites | -
+[vitest:parallel] Evidence Every test the runner reports appears in the evidence exactly once Tests spread across several files | -
+[vitest:parallel] Evidence Hooks leave no verdicts of their own Run whose test files register hooks | -
+[vitest:parallel] Evidence Hooks leave no verdicts of their own Suite whose hook fails before its tests | -
+[vitest:parallel] Evidence Skipped tests are reported as skipped Skipped test declared skipped | -
+[vitest:parallel] Evidence Skipped tests are reported as skipped Skipped test that skips itself partway through its function | -
+[vitest:parallel] Evidence Skipped tests are reported as skipped Test that skips itself with a reason | -
+[vitest:parallel] Evidence Verdicts report the state the runner assigned Test whose function completes | -
+[vitest:parallel] Evidence Verdicts report the state the runner assigned Test whose function throws | -
+[vitest:parallel] Evidence Verdicts report the state the runner assigned Test whose function throws a value with no message | -
+[vitest:parallel] Harness A run executes on the variant the launch's environment names Project whose configuration contradicts the execution mode | -
+[vitest:parallel] Harness A run executes on the variant the launch's environment names Variant named by the caller's environment | -
+[vitest:parallel] Harness A run executes on the variant the launch's environment names Variant named in the environment given to runTests | -
+[vitest:parallel] Harness A run executes the hooks its test files register Hooks at every scope | -
+[vitest:parallel] Harness A tracepoint is recorded only in a run the harness launched Tracepoint recorded outside a launched run | -
+[vitest:parallel] Harness Hooks registered through the harness are the launched runner's own hooks Hooks registered through the harness at every scope | -
+[vitest:parallel] Harness One run cannot affect the result of another Run following a completed run | -
+[vitest:parallel] Harness One run cannot affect the result of another Run following one launched with environment variables | -
+[vitest:parallel] Harness The harness names the test a test function serves Test functions reading their test's name | -
+[vitest:parallel] Harness The harness supplies a native option the running framework governs tests by Runner whose framework takes no native options | -
+[vitest:parallel] Harness The harness supplies a native option the running framework governs tests by Test registered with the supplied native option | -
+[vitest:parallel] Harness The project's configuration governs the run Configuration loading a setup file | -
+[vitest:parallel] Harness The project's configuration governs the run Configuration selecting the run's files | -
+[vitest:parallel] Harness The project's configuration governs the run Configuration setting a run option | -
+[vitest:parallel] Harness The project's configuration governs the run Paths relative to the project | -
+[vitest:parallel] Harness What the harness is given reaches the run Run naming several test files | -
+[vitest:parallel] Harness What the harness is given reaches the run Run with environment variables | -
+[vitest:parallel] Harness runTests returns what the run produced Run containing a failing test | -
+[vitest:parallel] Harness runTests returns what the run produced Run whose tests all pass | -
+[vitest:parallel] Harness runTests returns what the run produced Test files recording tracepoints | -
+[vitest:parallel] Harness runTests throws if the run fails outside its tests Environment naming no variant a runner matching none | -
+[vitest:parallel] Harness runTests throws if the run fails outside its tests Environment naming no variant an execution mode the runner does not offer | -
+[vitest:parallel] Harness runTests throws if the run fails outside its tests Environment naming no variant no execution mode | -
+[vitest:parallel] Harness runTests throws if the run fails outside its tests Environment naming no variant no runner | -
+[vitest:parallel] Harness runTests throws if the run fails outside its tests Project that does not exist | -
+[vitest:parallel] Harness runTests throws if the run fails outside its tests Project without configuration in the form a consumer writes configuration only in another form its runner accepts | -
+[vitest:parallel] Harness runTests throws if the run fails outside its tests Project without configuration in the form a consumer writes no configuration at all | -
+[vitest:parallel] Harness runTests throws if the run fails outside its tests Run with no test files | -
+[vitest:parallel] Harness runTests throws if the run fails outside its tests Runner process killed by a signal | -
+[vitest:parallel] Harness runTests throws if the run fails outside its tests Test file that does not exist | -
+[vitest:parallel] Harness runTests throws if the run fails outside its tests Test file that throws a value with no message as it loads | -
+[vitest:parallel] Harness runTests throws if the run fails outside its tests Test file that throws as it loads at the top level | -
+[vitest:parallel] Harness runTests throws if the run fails outside its tests Test file that throws as it loads in a suite callback as it registers | -
+[vitest:parallel] Harness runTests throws if the run fails outside its tests Tracepoints recorded before the run failed kills its own process with a signal | -
+[vitest:parallel] Harness runTests throws if the run fails outside its tests Tracepoints recorded before the run failed throws as it loads | -
+[vitest:parallel] Mutation Bridge Dry-run coverage is gathered from every process Dry run across several test files | -
+[vitest:parallel] Mutation Bridge Dry-run coverage is gathered from every process Dry run the runner did not conclude | -
+[vitest:parallel] Mutation Bridge Every process in a mutant run shares its mutant and hit count Mutant run across several test files | -
+[vitest:parallel] Mutation Bridge Mutation runs require the runner-variant interface Mutation run registered for one variant | -
+[vitest:parallel] Mutation Bridge Nothing of the bridge is visible outside a bridged run Caller's process after a bridged run | -
+[vitest:parallel] Mutation Bridge Nothing of the bridge is visible outside a bridged run Run outside a mutation run | -
+[vitest:parallel] Runner-Variant Interface Each variant runs the whole suite in isolation Several spec files run on several variants | -
+[vitest:parallel] Runner-Variant Interface Spec files are queued once per variant in a parallel run Several spec files in a parallel run | -
+[vitest:parallel] Runner-Variant Interface The variant list selects which variants run No variant list | -
+[vitest:parallel] Runner-Variant Interface The variant list selects which variants run Variant list naming a runner | -
+[vitest:parallel] Runner-Variant Interface The variant list selects which variants run Variant list naming a runner beside one of its own variants | -
+[vitest:parallel] Runner-Variant Interface The variant list selects which variants run Variant list naming a variant | -
+[vitest:parallel] Runner-Variant Interface The variant list selects which variants run Variant list naming a variant twice | -
+[vitest:parallel] Runner-Variant Interface The variant list selects which variants run Variant list out of the variant matrix's order | -
+[vitest:parallel] Runner-Variant Interface Unknown variant list entries fail the run Variant list with an entry naming nothing a variant list with an entry matching no runner or variant | -
+[vitest:parallel] Runner-Variant Interface Unknown variant list entries fail the run Variant list with an entry naming nothing an empty variant list | -
+[vitest:serial] Driver A cancelled skip leaves the test's verdict to what its function does next Skip cancelled before the function throws | -
+[vitest:serial] Driver A collected suite is handed the file it belongs to Suite callback reading its file | -
+[vitest:serial] Driver A function called through the driver is handed the caller's helpers among the test's native arguments Function called with the caller's helpers | killer
+[vitest:serial] Driver A skip stops the current test as not run Test skipped partway through its function | -
+[vitest:serial] Driver Argument names are read by the framework's own rule Function asking for native arguments | killer
+[vitest:serial] Driver Argument names are read by the framework's own rule Function asking for native arguments in a form the framework refuses | -
+[vitest:serial] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function destructuring only the caller's names | -
+[vitest:serial] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function taking no parameter | -
+[vitest:serial] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function with an empty destructuring before the per-test context | -
+[vitest:serial] Driver Driver suites are the framework's own suites Suite at the top level | killer
+[vitest:serial] Driver Driver suites are the framework's own suites Suite nested inside another | -
+[vitest:serial] Driver Driver tests are the framework's own tests Test using its native arguments | -
+[vitest:serial] Driver Driver tests are the framework's own tests Test whose function completes | -
+[vitest:serial] Driver Driver tests are the framework's own tests Test whose function throws | -
+[vitest:serial] Driver Every hook execution resolves to the test it serves Hooks resolving their test | -
+[vitest:serial] Driver Fixtures reach only the driver their runner's configuration sets Fixture loaded where no driver is set | killer
+[vitest:serial] Driver Native options govern a test as they govern a native test Test registered with a native option | -
+[vitest:serial] Driver Placeholder tests are never run Placeholder test beside a running test | killer
+[vitest:serial] Driver Skipped suites are registered but never entered Skipped suite beside a running test | killer
+[vitest:serial] Driver Tests are handed the native arguments their argument names ask for Test asking for native arguments its function does not name | -
+[vitest:serial] Driver The driver reports the failures held against a test since its function started Expected failure whose checks all pass | -
+[vitest:serial] Driver The driver reports the failures held against a test since its function started Function whose checks all pass | -
+[vitest:serial] Driver The driver reports the failures held against a test since its function started Function with a failed soft assertion | -
+[vitest:serial] Driver The driver reports the failures held against a test since its function started Function with several failed soft assertions | -
+[vitest:serial] Driver The driver reports the failures held against a test since its function started Soft assertion failing in a before-each hook | -
+[vitest:serial] Driver The driver reports the failures held against a test since its function started Soft assertion failing on an earlier attempt | -
+[vitest:serial] Driver The driver reports the skip the framework holds against a test Skip with a reason | -
+[vitest:serial] Driver The driver reports the skip the framework holds against a test Skip without a reason | -
+[vitest:serial] Driver The driver reports the skip the framework holds against a test Throw other than a skip | -
+[vitest:serial] Driver The test-ended hook runs before later after-each hooks in its suite After-each hook in a nested suite | -
+[vitest:serial] Driver The test-ended hook runs before later after-each hooks in its suite After-each hook registered after the callback | -
+[vitest:serial] Driver The test-ended hook runs for each test when the framework is done with its function Function that throws | killer
+[vitest:serial] Driver The test-ended hook runs for each test when the framework is done with its function Function the framework cuts short | -
+[vitest:serial] Driver The test-ended hook runs for each test when the framework is done with its function Placeholder test beside a test-ended hook | -
+[vitest:serial] Driver The test-ended hook runs for each test when the framework is done with its function Tests in nested suites | -
+[vitest:serial] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth directly under the top-level suite | -
+[vitest:serial] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth inside a doubly nested suite | -
+[vitest:serial] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth inside a nested suite | -
+[vitest:serial] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth outside any suite | -
+[vitest:serial] Evidence Every test the runner reports appears in the evidence exactly once Tests sharing a name in different suites | -
+[vitest:serial] Evidence Every test the runner reports appears in the evidence exactly once Tests spread across several files | -
+[vitest:serial] Evidence Hooks leave no verdicts of their own Run whose test files register hooks | -
+[vitest:serial] Evidence Hooks leave no verdicts of their own Suite whose hook fails before its tests | -
+[vitest:serial] Evidence Skipped tests are reported as skipped Skipped test declared skipped | -
+[vitest:serial] Evidence Skipped tests are reported as skipped Skipped test that skips itself partway through its function | -
+[vitest:serial] Evidence Skipped tests are reported as skipped Test that skips itself with a reason | -
+[vitest:serial] Evidence Verdicts report the state the runner assigned Test whose function completes | -
+[vitest:serial] Evidence Verdicts report the state the runner assigned Test whose function throws | -
+[vitest:serial] Evidence Verdicts report the state the runner assigned Test whose function throws a value with no message | -
+[vitest:serial] Harness A run executes on the variant the launch's environment names Project whose configuration contradicts the execution mode | -
+[vitest:serial] Harness A run executes on the variant the launch's environment names Variant named by the caller's environment | -
+[vitest:serial] Harness A run executes on the variant the launch's environment names Variant named in the environment given to runTests | -
+[vitest:serial] Harness A run executes the hooks its test files register Hooks at every scope | -
+[vitest:serial] Harness A tracepoint is recorded only in a run the harness launched Tracepoint recorded outside a launched run | -
+[vitest:serial] Harness Hooks registered through the harness are the launched runner's own hooks Hooks registered through the harness at every scope | -
+[vitest:serial] Harness One run cannot affect the result of another Run following a completed run | -
+[vitest:serial] Harness One run cannot affect the result of another Run following one launched with environment variables | -
+[vitest:serial] Harness The harness names the test a test function serves Test functions reading their test's name | -
+[vitest:serial] Harness The harness supplies a native option the running framework governs tests by Runner whose framework takes no native options | -
+[vitest:serial] Harness The harness supplies a native option the running framework governs tests by Test registered with the supplied native option | -
+[vitest:serial] Harness The project's configuration governs the run Configuration loading a setup file | -
+[vitest:serial] Harness The project's configuration governs the run Configuration selecting the run's files | -
+[vitest:serial] Harness The project's configuration governs the run Configuration setting a run option | -
+[vitest:serial] Harness The project's configuration governs the run Paths relative to the project | -
+[vitest:serial] Harness What the harness is given reaches the run Run naming several test files | -
+[vitest:serial] Harness What the harness is given reaches the run Run with environment variables | -
+[vitest:serial] Harness runTests returns what the run produced Run containing a failing test | -
+[vitest:serial] Harness runTests returns what the run produced Run whose tests all pass | -
+[vitest:serial] Harness runTests returns what the run produced Test files recording tracepoints | -
+[vitest:serial] Harness runTests throws if the run fails outside its tests Environment naming no variant a runner matching none | -
+[vitest:serial] Harness runTests throws if the run fails outside its tests Environment naming no variant an execution mode the runner does not offer | -
+[vitest:serial] Harness runTests throws if the run fails outside its tests Environment naming no variant no execution mode | -
+[vitest:serial] Harness runTests throws if the run fails outside its tests Environment naming no variant no runner | -
+[vitest:serial] Harness runTests throws if the run fails outside its tests Project that does not exist | -
+[vitest:serial] Harness runTests throws if the run fails outside its tests Project without configuration in the form a consumer writes configuration only in another form its runner accepts | -
+[vitest:serial] Harness runTests throws if the run fails outside its tests Project without configuration in the form a consumer writes no configuration at all | -
+[vitest:serial] Harness runTests throws if the run fails outside its tests Run with no test files | killer
+[vitest:serial] Harness runTests throws if the run fails outside its tests Runner process killed by a signal | killer
+[vitest:serial] Harness runTests throws if the run fails outside its tests Test file that does not exist | -
+[vitest:serial] Harness runTests throws if the run fails outside its tests Test file that throws a value with no message as it loads | -
+[vitest:serial] Harness runTests throws if the run fails outside its tests Test file that throws as it loads at the top level | -
+[vitest:serial] Harness runTests throws if the run fails outside its tests Test file that throws as it loads in a suite callback as it registers | -
+[vitest:serial] Harness runTests throws if the run fails outside its tests Tracepoints recorded before the run failed kills its own process with a signal | -
+[vitest:serial] Harness runTests throws if the run fails outside its tests Tracepoints recorded before the run failed throws as it loads | -
+[vitest:serial] Mutation Bridge Dry-run coverage is gathered from every process Dry run across several test files | -
+[vitest:serial] Mutation Bridge Dry-run coverage is gathered from every process Dry run the runner did not conclude | -
+[vitest:serial] Mutation Bridge Every process in a mutant run shares its mutant and hit count Mutant run across several test files | -
+[vitest:serial] Mutation Bridge Mutation runs require the runner-variant interface Mutation run registered for one variant | -
+[vitest:serial] Mutation Bridge Nothing of the bridge is visible outside a bridged run Caller's process after a bridged run | -
+[vitest:serial] Mutation Bridge Nothing of the bridge is visible outside a bridged run Run outside a mutation run | -
+[vitest:serial] Runner-Variant Interface Each variant runs the whole suite in isolation Several spec files run on several variants | -
+[vitest:serial] Runner-Variant Interface Spec files are queued once per variant in a parallel run Several spec files in a parallel run | -
+[vitest:serial] Runner-Variant Interface The variant list selects which variants run No variant list | -
+[vitest:serial] Runner-Variant Interface The variant list selects which variants run Variant list naming a runner | -
+[vitest:serial] Runner-Variant Interface The variant list selects which variants run Variant list naming a runner beside one of its own variants | -
+[vitest:serial] Runner-Variant Interface The variant list selects which variants run Variant list naming a variant | -
+[vitest:serial] Runner-Variant Interface The variant list selects which variants run Variant list naming a variant twice | -
+[vitest:serial] Runner-Variant Interface The variant list selects which variants run Variant list out of the variant matrix's order | -
+[vitest:serial] Runner-Variant Interface Unknown variant list entries fail the run Variant list with an entry naming nothing a variant list with an entry matching no runner or variant | -
+[vitest:serial] Runner-Variant Interface Unknown variant list entries fail the run Variant list with an entry naming nothing an empty variant list | -
+[vitest:threads] Driver A cancelled skip leaves the test's verdict to what its function does next Skip cancelled before the function throws | -
+[vitest:threads] Driver A collected suite is handed the file it belongs to Suite callback reading its file | -
+[vitest:threads] Driver A function called through the driver is handed the caller's helpers among the test's native arguments Function called with the caller's helpers | -
+[vitest:threads] Driver A skip stops the current test as not run Test skipped partway through its function | -
+[vitest:threads] Driver Argument names are read by the framework's own rule Function asking for native arguments | -
+[vitest:threads] Driver Argument names are read by the framework's own rule Function asking for native arguments in a form the framework refuses | -
+[vitest:threads] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function destructuring only the caller's names | -
+[vitest:threads] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function taking no parameter | -
+[vitest:threads] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function with an empty destructuring before the per-test context | -
+[vitest:threads] Driver Driver suites are the framework's own suites Suite at the top level | -
+[vitest:threads] Driver Driver suites are the framework's own suites Suite nested inside another | -
+[vitest:threads] Driver Driver tests are the framework's own tests Test using its native arguments | -
+[vitest:threads] Driver Driver tests are the framework's own tests Test whose function completes | -
+[vitest:threads] Driver Driver tests are the framework's own tests Test whose function throws | -
+[vitest:threads] Driver Every hook execution resolves to the test it serves Hooks resolving their test | -
+[vitest:threads] Driver Fixtures reach only the driver their runner's configuration sets Fixture loaded where no driver is set | -
+[vitest:threads] Driver Native options govern a test as they govern a native test Test registered with a native option | -
+[vitest:threads] Driver Placeholder tests are never run Placeholder test beside a running test | -
+[vitest:threads] Driver Skipped suites are registered but never entered Skipped suite beside a running test | -
+[vitest:threads] Driver Tests are handed the native arguments their argument names ask for Test asking for native arguments its function does not name | -
+[vitest:threads] Driver The driver reports the failures held against a test since its function started Expected failure whose checks all pass | -
+[vitest:threads] Driver The driver reports the failures held against a test since its function started Function whose checks all pass | -
+[vitest:threads] Driver The driver reports the failures held against a test since its function started Function with a failed soft assertion | -
+[vitest:threads] Driver The driver reports the failures held against a test since its function started Function with several failed soft assertions | -
+[vitest:threads] Driver The driver reports the failures held against a test since its function started Soft assertion failing in a before-each hook | -
+[vitest:threads] Driver The driver reports the failures held against a test since its function started Soft assertion failing on an earlier attempt | -
+[vitest:threads] Driver The driver reports the skip the framework holds against a test Skip with a reason | -
+[vitest:threads] Driver The driver reports the skip the framework holds against a test Skip without a reason | -
+[vitest:threads] Driver The driver reports the skip the framework holds against a test Throw other than a skip | -
+[vitest:threads] Driver The test-ended hook runs before later after-each hooks in its suite After-each hook in a nested suite | -
+[vitest:threads] Driver The test-ended hook runs before later after-each hooks in its suite After-each hook registered after the callback | -
+[vitest:threads] Driver The test-ended hook runs for each test when the framework is done with its function Function that throws | -
+[vitest:threads] Driver The test-ended hook runs for each test when the framework is done with its function Function the framework cuts short | -
+[vitest:threads] Driver The test-ended hook runs for each test when the framework is done with its function Placeholder test beside a test-ended hook | -
+[vitest:threads] Driver The test-ended hook runs for each test when the framework is done with its function Tests in nested suites | -
+[vitest:threads] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth directly under the top-level suite | -
+[vitest:threads] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth inside a doubly nested suite | -
+[vitest:threads] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth inside a nested suite | -
+[vitest:threads] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth outside any suite | -
+[vitest:threads] Evidence Every test the runner reports appears in the evidence exactly once Tests sharing a name in different suites | -
+[vitest:threads] Evidence Every test the runner reports appears in the evidence exactly once Tests spread across several files | -
+[vitest:threads] Evidence Hooks leave no verdicts of their own Run whose test files register hooks | -
+[vitest:threads] Evidence Hooks leave no verdicts of their own Suite whose hook fails before its tests | -
+[vitest:threads] Evidence Skipped tests are reported as skipped Skipped test declared skipped | -
+[vitest:threads] Evidence Skipped tests are reported as skipped Skipped test that skips itself partway through its function | -
+[vitest:threads] Evidence Skipped tests are reported as skipped Test that skips itself with a reason | -
+[vitest:threads] Evidence Verdicts report the state the runner assigned Test whose function completes | -
+[vitest:threads] Evidence Verdicts report the state the runner assigned Test whose function throws | -
+[vitest:threads] Evidence Verdicts report the state the runner assigned Test whose function throws a value with no message | -
+[vitest:threads] Harness A run executes on the variant the launch's environment names Project whose configuration contradicts the execution mode | -
+[vitest:threads] Harness A run executes on the variant the launch's environment names Variant named by the caller's environment | -
+[vitest:threads] Harness A run executes on the variant the launch's environment names Variant named in the environment given to runTests | -
+[vitest:threads] Harness A run executes the hooks its test files register Hooks at every scope | -
+[vitest:threads] Harness A tracepoint is recorded only in a run the harness launched Tracepoint recorded outside a launched run | -
+[vitest:threads] Harness Hooks registered through the harness are the launched runner's own hooks Hooks registered through the harness at every scope | -
+[vitest:threads] Harness One run cannot affect the result of another Run following a completed run | -
+[vitest:threads] Harness One run cannot affect the result of another Run following one launched with environment variables | -
+[vitest:threads] Harness The harness names the test a test function serves Test functions reading their test's name | -
+[vitest:threads] Harness The harness supplies a native option the running framework governs tests by Runner whose framework takes no native options | -
+[vitest:threads] Harness The harness supplies a native option the running framework governs tests by Test registered with the supplied native option | -
+[vitest:threads] Harness The project's configuration governs the run Configuration loading a setup file | -
+[vitest:threads] Harness The project's configuration governs the run Configuration selecting the run's files | -
+[vitest:threads] Harness The project's configuration governs the run Configuration setting a run option | -
+[vitest:threads] Harness The project's configuration governs the run Paths relative to the project | -
+[vitest:threads] Harness What the harness is given reaches the run Run naming several test files | -
+[vitest:threads] Harness What the harness is given reaches the run Run with environment variables | -
+[vitest:threads] Harness runTests returns what the run produced Run containing a failing test | -
+[vitest:threads] Harness runTests returns what the run produced Run whose tests all pass | -
+[vitest:threads] Harness runTests returns what the run produced Test files recording tracepoints | -
+[vitest:threads] Harness runTests throws if the run fails outside its tests Environment naming no variant a runner matching none | -
+[vitest:threads] Harness runTests throws if the run fails outside its tests Environment naming no variant an execution mode the runner does not offer | -
+[vitest:threads] Harness runTests throws if the run fails outside its tests Environment naming no variant no execution mode | -
+[vitest:threads] Harness runTests throws if the run fails outside its tests Environment naming no variant no runner | -
+[vitest:threads] Harness runTests throws if the run fails outside its tests Project that does not exist | -
+[vitest:threads] Harness runTests throws if the run fails outside its tests Project without configuration in the form a consumer writes configuration only in another form its runner accepts | -
+[vitest:threads] Harness runTests throws if the run fails outside its tests Project without configuration in the form a consumer writes no configuration at all | -
+[vitest:threads] Harness runTests throws if the run fails outside its tests Run with no test files | -
+[vitest:threads] Harness runTests throws if the run fails outside its tests Runner process killed by a signal | -
+[vitest:threads] Harness runTests throws if the run fails outside its tests Test file that does not exist | -
+[vitest:threads] Harness runTests throws if the run fails outside its tests Test file that throws a value with no message as it loads | -
+[vitest:threads] Harness runTests throws if the run fails outside its tests Test file that throws as it loads at the top level | -
+[vitest:threads] Harness runTests throws if the run fails outside its tests Test file that throws as it loads in a suite callback as it registers | -
+[vitest:threads] Harness runTests throws if the run fails outside its tests Tracepoints recorded before the run failed kills its own process with a signal | -
+[vitest:threads] Harness runTests throws if the run fails outside its tests Tracepoints recorded before the run failed throws as it loads | -
+[vitest:threads] Mutation Bridge Dry-run coverage is gathered from every process Dry run across several test files | -
+[vitest:threads] Mutation Bridge Dry-run coverage is gathered from every process Dry run the runner did not conclude | -
+[vitest:threads] Mutation Bridge Every process in a mutant run shares its mutant and hit count Mutant run across several test files | -
+[vitest:threads] Mutation Bridge Mutation runs require the runner-variant interface Mutation run registered for one variant | -
+[vitest:threads] Mutation Bridge Nothing of the bridge is visible outside a bridged run Caller's process after a bridged run | -
+[vitest:threads] Mutation Bridge Nothing of the bridge is visible outside a bridged run Run outside a mutation run | -
+[vitest:threads] Runner-Variant Interface Each variant runs the whole suite in isolation Several spec files run on several variants | -
+[vitest:threads] Runner-Variant Interface Spec files are queued once per variant in a parallel run Several spec files in a parallel run | -
+[vitest:threads] Runner-Variant Interface The variant list selects which variants run No variant list | -
+[vitest:threads] Runner-Variant Interface The variant list selects which variants run Variant list naming a runner | -
+[vitest:threads] Runner-Variant Interface The variant list selects which variants run Variant list naming a runner beside one of its own variants | -
+[vitest:threads] Runner-Variant Interface The variant list selects which variants run Variant list naming a variant | -
+[vitest:threads] Runner-Variant Interface The variant list selects which variants run Variant list naming a variant twice | -
+[vitest:threads] Runner-Variant Interface The variant list selects which variants run Variant list out of the variant matrix's order | -
+[vitest:threads] Runner-Variant Interface Unknown variant list entries fail the run Variant list with an entry naming nothing a variant list with an entry matching no runner or variant | -
+[vitest:threads] Runner-Variant Interface Unknown variant list entries fail the run Variant list with an entry naming nothing an empty variant list | -
+[wdio:parallel] Driver A cancelled skip leaves the test's verdict to what its function does next Skip cancelled before the function throws | killer
+[wdio:parallel] Driver A collected suite is handed the file it belongs to Suite callback reading its file | -
+[wdio:parallel] Driver A function called through the driver is handed the caller's helpers among the test's native arguments Function called with the caller's helpers | -
+[wdio:parallel] Driver A skip stops the current test as not run Test skipped partway through its function | -
+[wdio:parallel] Driver Argument names are read by the framework's own rule Function asking for native arguments | -
+[wdio:parallel] Driver Argument names are read by the framework's own rule Function asking for native arguments in a form the framework refuses | -
+[wdio:parallel] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function destructuring only the caller's names | -
+[wdio:parallel] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function taking no parameter | -
+[wdio:parallel] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function with an empty destructuring before the per-test context | -
+[wdio:parallel] Driver Driver suites are the framework's own suites Suite at the top level | -
+[wdio:parallel] Driver Driver suites are the framework's own suites Suite nested inside another | -
+[wdio:parallel] Driver Driver tests are the framework's own tests Test using its native arguments | -
+[wdio:parallel] Driver Driver tests are the framework's own tests Test whose function completes | -
+[wdio:parallel] Driver Driver tests are the framework's own tests Test whose function throws | -
+[wdio:parallel] Driver Every hook execution resolves to the test it serves Hooks resolving their test | -
+[wdio:parallel] Driver Fixtures reach only the driver their runner's configuration sets Fixture loaded where no driver is set | -
+[wdio:parallel] Driver Native options govern a test as they govern a native test Test registered with a native option | -
+[wdio:parallel] Driver Placeholder tests are never run Placeholder test beside a running test | -
+[wdio:parallel] Driver Skipped suites are registered but never entered Skipped suite beside a running test | -
+[wdio:parallel] Driver Tests are handed the native arguments their argument names ask for Test asking for native arguments its function does not name | -
+[wdio:parallel] Driver The driver reports the failures held against a test since its function started Expected failure whose checks all pass | -
+[wdio:parallel] Driver The driver reports the failures held against a test since its function started Function whose checks all pass | killer
+[wdio:parallel] Driver The driver reports the failures held against a test since its function started Function with a failed soft assertion | -
+[wdio:parallel] Driver The driver reports the failures held against a test since its function started Function with several failed soft assertions | -
+[wdio:parallel] Driver The driver reports the failures held against a test since its function started Soft assertion failing in a before-each hook | -
+[wdio:parallel] Driver The driver reports the failures held against a test since its function started Soft assertion failing on an earlier attempt | killer
+[wdio:parallel] Driver The driver reports the skip the framework holds against a test Skip with a reason | -
+[wdio:parallel] Driver The driver reports the skip the framework holds against a test Skip without a reason | -
+[wdio:parallel] Driver The driver reports the skip the framework holds against a test Throw other than a skip | -
+[wdio:parallel] Driver The test-ended hook runs before later after-each hooks in its suite After-each hook in a nested suite | -
+[wdio:parallel] Driver The test-ended hook runs before later after-each hooks in its suite After-each hook registered after the callback | -
+[wdio:parallel] Driver The test-ended hook runs for each test when the framework is done with its function Function that throws | -
+[wdio:parallel] Driver The test-ended hook runs for each test when the framework is done with its function Function the framework cuts short | -
+[wdio:parallel] Driver The test-ended hook runs for each test when the framework is done with its function Placeholder test beside a test-ended hook | -
+[wdio:parallel] Driver The test-ended hook runs for each test when the framework is done with its function Tests in nested suites | -
+[wdio:parallel] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth directly under the top-level suite | -
+[wdio:parallel] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth inside a doubly nested suite | -
+[wdio:parallel] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth inside a nested suite | -
+[wdio:parallel] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth outside any suite | -
+[wdio:parallel] Evidence Every test the runner reports appears in the evidence exactly once Tests sharing a name in different suites | -
+[wdio:parallel] Evidence Every test the runner reports appears in the evidence exactly once Tests spread across several files | -
+[wdio:parallel] Evidence Hooks leave no verdicts of their own Run whose test files register hooks | -
+[wdio:parallel] Evidence Hooks leave no verdicts of their own Suite whose hook fails before its tests | -
+[wdio:parallel] Evidence Skipped tests are reported as skipped Skipped test declared skipped | -
+[wdio:parallel] Evidence Skipped tests are reported as skipped Skipped test that skips itself partway through its function | -
+[wdio:parallel] Evidence Skipped tests are reported as skipped Test that skips itself with a reason | -
+[wdio:parallel] Evidence Verdicts report the state the runner assigned Test whose function completes | -
+[wdio:parallel] Evidence Verdicts report the state the runner assigned Test whose function throws | -
+[wdio:parallel] Evidence Verdicts report the state the runner assigned Test whose function throws a value with no message | -
+[wdio:parallel] Harness A run executes on the variant the launch's environment names Project whose configuration contradicts the execution mode | -
+[wdio:parallel] Harness A run executes on the variant the launch's environment names Variant named by the caller's environment | -
+[wdio:parallel] Harness A run executes on the variant the launch's environment names Variant named in the environment given to runTests | -
+[wdio:parallel] Harness A run executes the hooks its test files register Hooks at every scope | -
+[wdio:parallel] Harness A tracepoint is recorded only in a run the harness launched Tracepoint recorded outside a launched run | -
+[wdio:parallel] Harness Hooks registered through the harness are the launched runner's own hooks Hooks registered through the harness at every scope | -
+[wdio:parallel] Harness One run cannot affect the result of another Run following a completed run | -
+[wdio:parallel] Harness One run cannot affect the result of another Run following one launched with environment variables | -
+[wdio:parallel] Harness The harness names the test a test function serves Test functions reading their test's name | -
+[wdio:parallel] Harness The harness supplies a native option the running framework governs tests by Runner whose framework takes no native options | -
+[wdio:parallel] Harness The harness supplies a native option the running framework governs tests by Test registered with the supplied native option | -
+[wdio:parallel] Harness The project's configuration governs the run Configuration loading a setup file | -
+[wdio:parallel] Harness The project's configuration governs the run Configuration selecting the run's files | -
+[wdio:parallel] Harness The project's configuration governs the run Configuration setting a run option | -
+[wdio:parallel] Harness The project's configuration governs the run Paths relative to the project | -
+[wdio:parallel] Harness What the harness is given reaches the run Run naming several test files | -
+[wdio:parallel] Harness What the harness is given reaches the run Run with environment variables | -
+[wdio:parallel] Harness runTests returns what the run produced Run containing a failing test | -
+[wdio:parallel] Harness runTests returns what the run produced Run whose tests all pass | -
+[wdio:parallel] Harness runTests returns what the run produced Test files recording tracepoints | -
+[wdio:parallel] Harness runTests throws if the run fails outside its tests Environment naming no variant a runner matching none | -
+[wdio:parallel] Harness runTests throws if the run fails outside its tests Environment naming no variant an execution mode the runner does not offer | -
+[wdio:parallel] Harness runTests throws if the run fails outside its tests Environment naming no variant no execution mode | -
+[wdio:parallel] Harness runTests throws if the run fails outside its tests Environment naming no variant no runner | -
+[wdio:parallel] Harness runTests throws if the run fails outside its tests Project that does not exist | -
+[wdio:parallel] Harness runTests throws if the run fails outside its tests Project without configuration in the form a consumer writes configuration only in another form its runner accepts | -
+[wdio:parallel] Harness runTests throws if the run fails outside its tests Project without configuration in the form a consumer writes no configuration at all | -
+[wdio:parallel] Harness runTests throws if the run fails outside its tests Run with no test files | -
+[wdio:parallel] Harness runTests throws if the run fails outside its tests Runner process killed by a signal | -
+[wdio:parallel] Harness runTests throws if the run fails outside its tests Test file that does not exist | -
+[wdio:parallel] Harness runTests throws if the run fails outside its tests Test file that throws a value with no message as it loads | -
+[wdio:parallel] Harness runTests throws if the run fails outside its tests Test file that throws as it loads at the top level | -
+[wdio:parallel] Harness runTests throws if the run fails outside its tests Test file that throws as it loads in a suite callback as it registers | -
+[wdio:parallel] Harness runTests throws if the run fails outside its tests Tracepoints recorded before the run failed kills its own process with a signal | -
+[wdio:parallel] Harness runTests throws if the run fails outside its tests Tracepoints recorded before the run failed throws as it loads | -
+[wdio:parallel] Mutation Bridge Dry-run coverage is gathered from every process Dry run across several test files | -
+[wdio:parallel] Mutation Bridge Dry-run coverage is gathered from every process Dry run the runner did not conclude | -
+[wdio:parallel] Mutation Bridge Every process in a mutant run shares its mutant and hit count Mutant run across several test files | -
+[wdio:parallel] Mutation Bridge Mutation runs require the runner-variant interface Mutation run registered for one variant | -
+[wdio:parallel] Mutation Bridge Nothing of the bridge is visible outside a bridged run Caller's process after a bridged run | -
+[wdio:parallel] Mutation Bridge Nothing of the bridge is visible outside a bridged run Run outside a mutation run | -
+[wdio:parallel] Runner-Variant Interface Each variant runs the whole suite in isolation Several spec files run on several variants | -
+[wdio:parallel] Runner-Variant Interface Spec files are queued once per variant in a parallel run Several spec files in a parallel run | -
+[wdio:parallel] Runner-Variant Interface The variant list selects which variants run No variant list | -
+[wdio:parallel] Runner-Variant Interface The variant list selects which variants run Variant list naming a runner | -
+[wdio:parallel] Runner-Variant Interface The variant list selects which variants run Variant list naming a runner beside one of its own variants | -
+[wdio:parallel] Runner-Variant Interface The variant list selects which variants run Variant list naming a variant | -
+[wdio:parallel] Runner-Variant Interface The variant list selects which variants run Variant list naming a variant twice | -
+[wdio:parallel] Runner-Variant Interface The variant list selects which variants run Variant list out of the variant matrix's order | -
+[wdio:parallel] Runner-Variant Interface Unknown variant list entries fail the run Variant list with an entry naming nothing a variant list with an entry matching no runner or variant | -
+[wdio:parallel] Runner-Variant Interface Unknown variant list entries fail the run Variant list with an entry naming nothing an empty variant list | -
+[wdio:serial] Driver A cancelled skip leaves the test's verdict to what its function does next Skip cancelled before the function throws | -
+[wdio:serial] Driver A collected suite is handed the file it belongs to Suite callback reading its file | -
+[wdio:serial] Driver A function called through the driver is handed the caller's helpers among the test's native arguments Function called with the caller's helpers | -
+[wdio:serial] Driver A skip stops the current test as not run Test skipped partway through its function | -
+[wdio:serial] Driver Argument names are read by the framework's own rule Function asking for native arguments | -
+[wdio:serial] Driver Argument names are read by the framework's own rule Function asking for native arguments in a form the framework refuses | -
+[wdio:serial] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function destructuring only the caller's names | -
+[wdio:serial] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function taking no parameter | -
+[wdio:serial] Driver Argument names are read by the framework's own rule Function asking for no native arguments a function with an empty destructuring before the per-test context | -
+[wdio:serial] Driver Driver suites are the framework's own suites Suite at the top level | killer
+[wdio:serial] Driver Driver suites are the framework's own suites Suite nested inside another | -
+[wdio:serial] Driver Driver tests are the framework's own tests Test using its native arguments | -
+[wdio:serial] Driver Driver tests are the framework's own tests Test whose function completes | -
+[wdio:serial] Driver Driver tests are the framework's own tests Test whose function throws | -
+[wdio:serial] Driver Every hook execution resolves to the test it serves Hooks resolving their test | -
+[wdio:serial] Driver Fixtures reach only the driver their runner's configuration sets Fixture loaded where no driver is set | -
+[wdio:serial] Driver Native options govern a test as they govern a native test Test registered with a native option | -
+[wdio:serial] Driver Placeholder tests are never run Placeholder test beside a running test | -
+[wdio:serial] Driver Skipped suites are registered but never entered Skipped suite beside a running test | -
+[wdio:serial] Driver Tests are handed the native arguments their argument names ask for Test asking for native arguments its function does not name | -
+[wdio:serial] Driver The driver reports the failures held against a test since its function started Expected failure whose checks all pass | -
+[wdio:serial] Driver The driver reports the failures held against a test since its function started Function whose checks all pass | -
+[wdio:serial] Driver The driver reports the failures held against a test since its function started Function with a failed soft assertion | -
+[wdio:serial] Driver The driver reports the failures held against a test since its function started Function with several failed soft assertions | -
+[wdio:serial] Driver The driver reports the failures held against a test since its function started Soft assertion failing in a before-each hook | -
+[wdio:serial] Driver The driver reports the failures held against a test since its function started Soft assertion failing on an earlier attempt | -
+[wdio:serial] Driver The driver reports the skip the framework holds against a test Skip with a reason | -
+[wdio:serial] Driver The driver reports the skip the framework holds against a test Skip without a reason | -
+[wdio:serial] Driver The driver reports the skip the framework holds against a test Throw other than a skip | -
+[wdio:serial] Driver The test-ended hook runs before later after-each hooks in its suite After-each hook in a nested suite | -
+[wdio:serial] Driver The test-ended hook runs before later after-each hooks in its suite After-each hook registered after the callback | -
+[wdio:serial] Driver The test-ended hook runs for each test when the framework is done with its function Function that throws | -
+[wdio:serial] Driver The test-ended hook runs for each test when the framework is done with its function Function the framework cuts short | -
+[wdio:serial] Driver The test-ended hook runs for each test when the framework is done with its function Placeholder test beside a test-ended hook | -
+[wdio:serial] Driver The test-ended hook runs for each test when the framework is done with its function Tests in nested suites | -
+[wdio:serial] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth directly under the top-level suite | -
+[wdio:serial] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth inside a doubly nested suite | -
+[wdio:serial] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth inside a nested suite | -
+[wdio:serial] Evidence Every test the runner reports appears in the evidence exactly once Test at any depth outside any suite | -
+[wdio:serial] Evidence Every test the runner reports appears in the evidence exactly once Tests sharing a name in different suites | killer
+[wdio:serial] Evidence Every test the runner reports appears in the evidence exactly once Tests spread across several files | -
+[wdio:serial] Evidence Hooks leave no verdicts of their own Run whose test files register hooks | -
+[wdio:serial] Evidence Hooks leave no verdicts of their own Suite whose hook fails before its tests | -
+[wdio:serial] Evidence Skipped tests are reported as skipped Skipped test declared skipped | -
+[wdio:serial] Evidence Skipped tests are reported as skipped Skipped test that skips itself partway through its function | -
+[wdio:serial] Evidence Skipped tests are reported as skipped Test that skips itself with a reason | -
+[wdio:serial] Evidence Verdicts report the state the runner assigned Test whose function completes | -
+[wdio:serial] Evidence Verdicts report the state the runner assigned Test whose function throws | -
+[wdio:serial] Evidence Verdicts report the state the runner assigned Test whose function throws a value with no message | -
+[wdio:serial] Harness A run executes on the variant the launch's environment names Project whose configuration contradicts the execution mode | -
+[wdio:serial] Harness A run executes on the variant the launch's environment names Variant named by the caller's environment | -
+[wdio:serial] Harness A run executes on the variant the launch's environment names Variant named in the environment given to runTests | -
+[wdio:serial] Harness A run executes the hooks its test files register Hooks at every scope | -
+[wdio:serial] Harness A tracepoint is recorded only in a run the harness launched Tracepoint recorded outside a launched run | -
+[wdio:serial] Harness Hooks registered through the harness are the launched runner's own hooks Hooks registered through the harness at every scope | -
+[wdio:serial] Harness One run cannot affect the result of another Run following a completed run | -
+[wdio:serial] Harness One run cannot affect the result of another Run following one launched with environment variables | -
+[wdio:serial] Harness The harness names the test a test function serves Test functions reading their test's name | -
+[wdio:serial] Harness The harness supplies a native option the running framework governs tests by Runner whose framework takes no native options | -
+[wdio:serial] Harness The harness supplies a native option the running framework governs tests by Test registered with the supplied native option | -
+[wdio:serial] Harness The project's configuration governs the run Configuration loading a setup file | -
+[wdio:serial] Harness The project's configuration governs the run Configuration selecting the run's files | -
+[wdio:serial] Harness The project's configuration governs the run Configuration setting a run option | -
+[wdio:serial] Harness The project's configuration governs the run Paths relative to the project | -
+[wdio:serial] Harness What the harness is given reaches the run Run naming several test files | -
+[wdio:serial] Harness What the harness is given reaches the run Run with environment variables | -
+[wdio:serial] Harness runTests returns what the run produced Run containing a failing test | -
+[wdio:serial] Harness runTests returns what the run produced Run whose tests all pass | -
+[wdio:serial] Harness runTests returns what the run produced Test files recording tracepoints | -
+[wdio:serial] Harness runTests throws if the run fails outside its tests Environment naming no variant a runner matching none | -
+[wdio:serial] Harness runTests throws if the run fails outside its tests Environment naming no variant an execution mode the runner does not offer | -
+[wdio:serial] Harness runTests throws if the run fails outside its tests Environment naming no variant no execution mode | -
+[wdio:serial] Harness runTests throws if the run fails outside its tests Environment naming no variant no runner | -
+[wdio:serial] Harness runTests throws if the run fails outside its tests Project that does not exist | -
+[wdio:serial] Harness runTests throws if the run fails outside its tests Project without configuration in the form a consumer writes configuration only in another form its runner accepts | -
+[wdio:serial] Harness runTests throws if the run fails outside its tests Project without configuration in the form a consumer writes no configuration at all | -
+[wdio:serial] Harness runTests throws if the run fails outside its tests Run with no test files | -
+[wdio:serial] Harness runTests throws if the run fails outside its tests Runner process killed by a signal | -
+[wdio:serial] Harness runTests throws if the run fails outside its tests Test file that does not exist | -
+[wdio:serial] Harness runTests throws if the run fails outside its tests Test file that throws a value with no message as it loads | -
+[wdio:serial] Harness runTests throws if the run fails outside its tests Test file that throws as it loads at the top level | -
+[wdio:serial] Harness runTests throws if the run fails outside its tests Test file that throws as it loads in a suite callback as it registers | -
+[wdio:serial] Harness runTests throws if the run fails outside its tests Tracepoints recorded before the run failed kills its own process with a signal | -
+[wdio:serial] Harness runTests throws if the run fails outside its tests Tracepoints recorded before the run failed throws as it loads | -
+[wdio:serial] Mutation Bridge Dry-run coverage is gathered from every process Dry run across several test files | -
+[wdio:serial] Mutation Bridge Dry-run coverage is gathered from every process Dry run the runner did not conclude | -
+[wdio:serial] Mutation Bridge Every process in a mutant run shares its mutant and hit count Mutant run across several test files | -
+[wdio:serial] Mutation Bridge Mutation runs require the runner-variant interface Mutation run registered for one variant | -
+[wdio:serial] Mutation Bridge Nothing of the bridge is visible outside a bridged run Caller's process after a bridged run | -
+[wdio:serial] Mutation Bridge Nothing of the bridge is visible outside a bridged run Run outside a mutation run | -
+[wdio:serial] Runner-Variant Interface Each variant runs the whole suite in isolation Several spec files run on several variants | -
+[wdio:serial] Runner-Variant Interface Spec files are queued once per variant in a parallel run Several spec files in a parallel run | -
+[wdio:serial] Runner-Variant Interface The variant list selects which variants run No variant list | -
+[wdio:serial] Runner-Variant Interface The variant list selects which variants run Variant list naming a runner | -
+[wdio:serial] Runner-Variant Interface The variant list selects which variants run Variant list naming a runner beside one of its own variants | -
+[wdio:serial] Runner-Variant Interface The variant list selects which variants run Variant list naming a variant | -
+[wdio:serial] Runner-Variant Interface The variant list selects which variants run Variant list naming a variant twice | -
+[wdio:serial] Runner-Variant Interface The variant list selects which variants run Variant list out of the variant matrix's order | -
+[wdio:serial] Runner-Variant Interface Unknown variant list entries fail the run Variant list with an entry naming nothing a variant list with an entry matching no runner or variant | -
+[wdio:serial] Runner-Variant Interface Unknown variant list entries fail the run Variant list with an entry naming nothing an empty variant list | -
