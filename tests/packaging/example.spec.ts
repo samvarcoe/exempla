@@ -50,6 +50,15 @@ describe('Running the example specification', () => {
         return { status, report: installed.acceptanceReport(recordPath) };
     };
 
+    // A pinned status names the scenario that strayed, never why, and the record does not outlive a CI job.
+    afterEach(function () {
+        if (this.currentTest?.state === 'failed' && fs.existsSync(recordPath)) {
+            const thrown = installed.acceptanceReport(recordPath).features.flatMap(leavesOf)
+                .flatMap((leaf) => leaf.executions.flatMap((execution) => (execution.error ? [`${leaf.name} (${leaf.status}): ${execution.error.stack ?? execution.error.message}`] : [])));
+            console.log(['Errors thrown in the example\'s run:', ...thrown].map(stripVTControlCharacters).join('\n\n'));
+        }
+    });
+
     const pagePath = path.join(project, 'output/acceptance.html');
 
     // The project's own script renders the page, so the subpath resolves from the consumer's installation.
