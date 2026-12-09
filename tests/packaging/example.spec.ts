@@ -239,7 +239,7 @@ describe('Running the example specification', () => {
         expect(statusesOf(report, registration), 'User Registration is untouched by either fault').to.deep.equal(registrationStatuses);
         expect(statusesOf(report, signIn), 'User Sign-In statuses on the broken version').to.deep.equal({
             ...signInStatuses,
-            'Failure at the lockout threshold': 'passed',
+            'Failure at the lockout threshold': 'failed',
             'Sign-in to a locked account': 'blocked',
             'Requesting a reset link': 'inconclusive',
             'Resetting the password through the emailed link': 'inconclusive',
