@@ -22,6 +22,10 @@ jobs:
           - name: mutation gate
             script: adapters:tests:mutation-gate
     name: ${{ matrix.name }}
+    # These suites run WebdriverIO on a stub protocol and start no driver. With this set, each launcher skips
+    # its chromedriver download; unset, parallel launchers race to fill one cache and fail the run.
+    env:
+      CHROMEDRIVER_PATH: unused
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v7
