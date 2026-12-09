@@ -3031,7 +3031,7 @@
 [vitest:concurrent] Test API - Every Check Counts Test errors carry every failed check Soft assertion failing in a test function that never resolves its precondition | -
 [vitest:concurrent] Test API - Every Check Counts Tests the framework abandons stay inconclusive Soft assertion failing before the framework cuts the test function short | -
 [vitest:concurrent] Test API - Native Tests A scenario's native options reach the framework as given Scenario registered with a native option a parameterised scenario | -
-[vitest:concurrent] Test API - Native Tests A scenario's native options reach the framework as given Scenario registered with a native option a plain scenario | -
+[vitest:concurrent] Test API - Native Tests A scenario's native options reach the framework as given Scenario registered with a native option a plain scenario | killer
 [vitest:concurrent] Test API - Native Tests Native arguments are asked for by the framework's own rule Native arguments asked for in a form the framework refuses | -
 [vitest:concurrent] Test API - Native Tests Native arguments are typed as the framework types them Test function type-checked against its runner's entry point a scenario's test function | -
 [vitest:concurrent] Test API - Native Tests Native arguments are typed as the framework types them Test function type-checked against its runner's entry point an example's test function | -
