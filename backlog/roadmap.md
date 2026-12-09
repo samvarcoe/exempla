@@ -19,6 +19,8 @@ Ordered by severity.
 
 | Issue | What goes wrong |
 |---|---|
+| [Declared files' suffix check](./issues/declared-files-suffix-check.md) | The suffix check on declared files does nothing on Linux, so core's mutation run cannot reach its threshold there and the release workflow cannot pass |
+| [Example session lost on refresh](./issues/example-session-lost-on-refresh.md) | The example's returning-user scenario fails at random in CI, on both browser runners, so the packaging grid rarely passes whole |
 | [Minor implementation defects](./issues/minor-implementation-defects.md) | Error paths, release ordering, dependency ranges and small tidy-ups, bundled until one is picked up |
 
 ## Product
